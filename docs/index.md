@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026-11-29
+## Updated on 2026-12-01
 
 ---
 
@@ -23,6 +23,11 @@ layout: default
 | Date | Title | Authors | Links |
 |:----------:|:---|:---|:---:|
 | `2005-12-29` | **The Topology of Music Recommendation Networks** | Pedro Cano, Oscar Celma, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/physics/0512266) |
+| `2026-11-27` | **Bidirectional Across Items, Sequential Within IDs: Hierarchy-Preserving Masked Discrete Diffusion for Generative Recommendation** | Katherine Tieu, Dongqi Fu, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2611.37093) |
+| `2026-11-27` | **MT-STAR: Spatio-Temporally Aware Generative Recommendation for Meituan's Local-Life Services** | Yingbin Mo, Wenjia Yi, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2611.36946) |
+| `2026-11-26` | **Beyond Post-hoc Rationales: Improving Reasoning SFT for LLM-based Recommendation** | Yufei Ye, Jiaxin Deng, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2611.36031) |
+| `2026-11-26` | **When Popularity Fails: Fair and Equitable Long-Tail Recommendation with Fairness-Constrained Learning** | Subham Raj, Prateek, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2611.35573) |
+| `2026-11-26` | **DuoFormer: Parallel Shared and Task-Specific Modeling for Industrial Multi-Task Recommendation** | Xiangming Li, Shijie Zhu, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2611.35395) |
 | `2026-11-25` | **Grounding User Preferences in Shared Multimodal Concepts for Recommendation** | Ao Xu, Jinhui Huang, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2611.34436) |
 | `2026-11-25` | **Calibration of Neuromusculoskeletal Models Using Differentiable Physics: Recommendations for Improving Model Accuracy** | Philip Sanderink, Yingfan Zhou, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2611.34428) |
 | `2026-11-25` | **RecField: Embedding Recommendations into Spatial Movie Organization as Affordances for Serendipitous Encounters** | Kenta Oku | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2611.34330) |
