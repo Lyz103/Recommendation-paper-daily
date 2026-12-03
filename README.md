@@ -1,4 +1,4 @@
-## Updated on 2026-12-01
+## Updated on 2026-12-03
 
 ---
 
@@ -26,6 +26,27 @@
 | Date | Title | Authors | Links |
 |:----------:|:---|:---|:---:|
 | `2005-12-29` | **The Topology of Music Recommendation Networks** | Pedro Cano, Oscar Celma, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/physics/0512266) |
+| `2026-12-02` | **Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs** | Hongxi Cui, Yijia Sun, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.03849) |
+| `2026-12-02` | **Cross-modal Image Recommendation for News Articles by Multimodal Foundation Models-based Retrieval-Reranking** | Damianos Galanopoulos, Andreas Goulas, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.03476) |
+| `2026-12-02` | **Hypergraph Reasoning and Clustering-based Aspect Enhancement for Explainable Recommendation** | Quang-Huy Nguyen, Duc-Hoang Pham, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.03416) |
+| `2026-12-02` | **Hierarchical Conditional Transition Memory for Generative Recommendation** | Mingjia Yin, Hao Wang, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.03251) |
+| `2026-12-02` | **Intent-guided Semantic Regularization for LLM-enhanced Sequential Recommendation** | Hye-young Kim, Seongmin Park, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.03208) |
+| `2026-12-01` | **Constraint-Gated Recommendation for Patient-Oriented Health Recommender Systems: A Unified Formal Framework and a Simulation Study** | T. V. Afanasieva | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.01939) |
+| `2026-12-01` | **BASIS: Bridging Hard and Soft Semantic IDs for Graph-based Recommendation** | Yang Cao, Wei Zhang | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.01761) |
+| `2026-12-01` | **Aligning Where It Matters: Critical-Branch Preference Optimization for LLM-based Generative Recommendation** | Ruifeng Ren, Shaojie Zhu, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.01649) |
+| `2026-12-01` | **Semantic IDs Are Interfaces: Stability-Constrained Evolution for Continual Generative Recommendation** | Jinfeng Xu, Zheyu Chen, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.01572) |
+| `2026-12-01` | **Structure Diffusion Quantization: Learning Stable Coarse-to-Fine Semantic IDs for Generative Recommendation** | Cong Xu, Zihan Liao, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.01219) |
+| `2026-12-01` | **Agent-R: Making More Evidence Matter in Agentic Multi-Path Recommendation** | Wei Yang, Zihan Lin, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.01134) |
+| `2026-12-01` | **From Understanding to Recommendation: Benchmarking and Empowering Multimodal Large Language Models for Portrait Photography** | Zhichao Yang, Tianjiao Gu, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.00832) |
+| `2026-11-30` | **From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation** | Yuxi Huang, Silin Zhou, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2611.41578) |
+| `2026-11-30` | **LAMP: Language-Aligned Multi-Intent Parallel Decoding of Semantic IDs for Generative Recommendation** | Yixuan Xu, Yuheng Chen, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2611.41409) |
+| `2026-11-30` | **Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation** | Jingyu Li, Chenhao He, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2611.41084) |
+| `2026-11-30` | **Codebook-Based Semantic IDs in Generative Recommendation: Enabling Interface, Emerging Bottleneck** | Danil Gusak, Evgeny Frolov | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2611.40864) |
+| `2026-11-30` | **CollabBank: Compact Collaborative Memory for Accurate Federated Recommendation** | Daewon Gwak, Jaehyun Park, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2611.40811) |
+| `2026-11-30` | **Omni-SID: Preserving Cross-Modal Retrieval Through Semantic Tokenization for Generative Recommendation** | Junxiang Zeng, Haopeng Jin, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2611.40810) |
+| `2026-11-30` | **Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?** | Yuqing Liu, Huiyuan Chen, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2611.40349) |
+| `2026-11-29` | **Explainability-Guided History Distillation for Efficient Sequential Recommendation** | Akash Pandey, Addrish Roy, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2611.40045) |
+| `2026-11-29` | **Beyond Single View: Cross-Modal Graph Transformation for LLM-based Recommendation** | Yibiao Wei, Jie Zou, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2611.39580) |
 | `2026-11-27` | **Bidirectional Across Items, Sequential Within IDs: Hierarchy-Preserving Masked Discrete Diffusion for Generative Recommendation** | Katherine Tieu, Dongqi Fu, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2611.37093) |
 | `2026-11-27` | **MT-STAR: Spatio-Temporally Aware Generative Recommendation for Meituan's Local-Life Services** | Yingbin Mo, Wenjia Yi, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2611.36946) |
 | `2026-11-26` | **Beyond Post-hoc Rationales: Improving Reasoning SFT for LLM-based Recommendation** | Yufei Ye, Jiaxin Deng, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2611.36031) |
