@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026-12-03
+## Updated on 2026-12-04
 
 ---
 
@@ -23,6 +23,11 @@ layout: default
 | Date | Title | Authors | Links |
 |:----------:|:---|:---|:---:|
 | `2005-12-29` | **The Topology of Music Recommendation Networks** | Pedro Cano, Oscar Celma, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/physics/0512266) |
+| `2026-12-03` | **The Price of Decoupling Recommendation and Exploration in Hybrid Policy Identification** | Kaixiang Wang, Zhaojiacheng Zhou, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.05912) |
+| `2026-12-03` | **Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation** | Ji Dai, Zhuang Zhuang, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.04884) |
+| `2026-12-03` | **MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data** | Xiaotong Yu, Joshua Y. Kim, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.04820) |
+| `2026-12-03` | **CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users** | Hyeongjun Yun, Taesan Kim, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.04785) |
+| `2026-12-02` | **Efficient Business-Controllable Autoregressive Re-ranking for Industrial Recommendation** | Lele Chang, Chongwu Ruan, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.04447) |
 | `2026-12-02` | **Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs** | Hongxi Cui, Yijia Sun, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.03849) |
 | `2026-12-02` | **Cross-modal Image Recommendation for News Articles by Multimodal Foundation Models-based Retrieval-Reranking** | Damianos Galanopoulos, Andreas Goulas, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.03476) |
 | `2026-12-02` | **Hypergraph Reasoning and Clustering-based Aspect Enhancement for Explainable Recommendation** | Quang-Huy Nguyen, Duc-Hoang Pham, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.03416) |
