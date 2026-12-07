@@ -22681,6 +22681,50 @@
             "abstract": "Generative re-ranking conditions each decision on previously selected items, enabling context-aware list modeling. Industrial deployment faces two barriers: business controls require explicit candidate-level scores, and scoring hundreds of candidates at every round makes projection and attention a latency bottleneck.   We propose a business-controllable, mask-driven discriminative auto-regressive (AR) re-ranking framework. It preserves explicit scores and represents business coefficients and online controls as model inputs. Dynamic attention and feasibility masks encode AR dependencies and business-compatible candidate selection. Multi-round prediction, rule execution, and selection run in a unified static serving graph, enabling graph-level optimization. Cross-round caching reuses round-invariant projections. For deeper layers, the Off-Diagonal Transformer (ODT) mitigates Self-Loop Dominance by removing candidate-side key-value projections and attention self-loops. It focuses attention on candidate-context interactions while preserving point-wise information through residual pathways, reducing per-round KV-projection and attention complexities from $O(ND^2)$ and $O(N(N+L)D)$ to $O(D^2)$ and $O(NLD)$, where $N$, $L$, and $D$ are candidate count, list length, and hidden size.   On Shopee's Product Detail Page, the framework improves CTR/CVR GAUC by 0.53/0.79 percentage points, with TensorFlow graph execution latency below 7.5 ms on an NVIDIA L40S GPU. Online A/B tests across six regions show Order gains of 2.58%-4.66% and GMV gains of 2.38%-5.80%. It is fully deployed across all PDP regions and in Daily Discover in Indonesia, Shopee's largest market, with rollout to other regions planned.",
             "primary_category": "cs.IR",
             "code_url": "null"
+        },
+        "2612.07840": {
+            "title": "LLM-Enhanced Multi-Hypergraph Diffusion Network for API Recommendation",
+            "authors": "Haobing Liu, Haishuo Han, Yanmin Zhu, Yanwei Yu, Ruobing Jiang, Nannan Xu",
+            "first_author": "Haobing Liu",
+            "url": "http://arxiv.org/abs/2612.07840v1",
+            "pdf_url": "http://arxiv.org/abs/2612.07840",
+            "publish_date": "2026-12-04",
+            "abstract": "Web API recommendation aims to identify APIs that satisfy mashup requirements, thereby improving service discovery and composition efficiency. However, achieving accurate API recommendation still faces three main limitations: a semantic gap exists between the outputs of LLMs and the inputs of recommenders; substitutable and complementary relationships are generally not jointly modeled; and repeated message passing may accumulate noisy information (e.g., from description errors and inconsistent terminology) and reduce representation quality. To address these limitations, we propose LeadRec, an LLM-enhanced multi-hypergraph diffusion network. Specifically, an LLM-enhanced vector-quantized representation generation module transforms the representations output by the LLM into recommendation-oriented representations. A multi-view contrastive hypergraph convolution module jointly models high-order substitutable and complementary relationships and aligns different views through contrastive learning. A diffusion refinement module further improves the robustness of API representations to noise perturbations before recommendation. Extensive experiments on the real-world ProgrammableWeb dataset demonstrate that our method outperforms all compared methods.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.07775": {
+            "title": "BAD: Backtracking Autoregressive Decoding in Generative Recommendation",
+            "authors": "Zhe Li, Weiqin Yang, Bohao Wang, Haibo Xing, Tongya Zheng, Zulong Chen, Can Wang, Jiawei Chen",
+            "first_author": "Zhe Li",
+            "url": "http://arxiv.org/abs/2612.07775v1",
+            "pdf_url": "http://arxiv.org/abs/2612.07775",
+            "publish_date": "2026-12-04",
+            "abstract": "Generative recommendation (GR) represents each item as a sequence of discrete tokens and autoregressively generates the target item token by token. However, because standard autoregressive decoding is strictly forward-only, once an incorrect token is selected, the generation is irreversibly trapped in an erroneous branch, rendering the target item permanently unreachable. Notably, our empirical analysis reveals that over 80\\% of samples already go astray at the first token. While equipping decoding with a backtracking mechanism to step back from erroneous tokens is an intuitive remedy, realizing it in GR faces two primary challenges: backtracking probabilities are non-trivial to estimate, and explicit trial-and-error simulation incurs prohibitive latency while being incompatible with existing decoding strategies. To overcome these challenges, we propose \\textbf{BAD} (\\underline{\\textbf{B}}acktracking \\underline{\\textbf{A}}utoregressive \\underline{\\textbf{D}}ecoding), a plug-and-play and inference-efficient decoding framework. First, BAD freezes the pretrained backbone and attaches a lightweight backtracking head with $p$-aware reweighting to accurately estimate backtracking probabilities for high-forward-probability erroneous tokens. Second, BAD introduces implicit backtracking by modeling the step-wise backtracking process as a Markov chain and deriving a backtracking-aware forward probability from its closed-form stationary distribution, thereby avoiding sequential simulation while remaining fully compatible with standard decoding strategies such as beam search. Extensive offline evaluations across four datasets and three GR backbones demonstrate that BAD outperforms state-of-the-art baselines by an average of 4.44\\% with marginal overhead, and online A/B tests on a large-scale industrial platform confirm significant gains in key business metrics.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.07549": {
+            "title": "Familiarity-Aware Score Adjustment for Recommendation: An Empirical Study Across Five Tasks",
+            "authors": "Liang Chen",
+            "first_author": "Liang Chen",
+            "url": "http://arxiv.org/abs/2612.07549v1",
+            "pdf_url": "http://arxiv.org/abs/2612.07549",
+            "publish_date": "2026-12-04",
+            "abstract": "Sequential recommenders already learn from interaction histories. We study how much their rankings improve when candidates familiar to a user and candidates new to that user receive an explicit score adjustment, and when each group benefits from its own scorer. We compare the same baseline architecture with and without one validation-selected adjustment on KuaiLive, Twitch, Yambda, VTuber, and KuaiRec. Each KuaiRec scoring rule also selects its training epoch. Across the five tasks, mean relative gains in test normalized discounted cumulative gain (NDCG) range from 0.9% to 30.7%, with gains at all three seeds on every task. The value of separate scorers depends on the task and the model. On KuaiLive, a shared encoder with a history-aware output layer achieves nearly the same NDCG@20 as two separate scorers with about one quarter of their trainable parameters. On Twitch a different scorer for new streamers improves their ranks, while splitting LiveRec into two models lowers overall NDCG. These comparisons identify a low-cost baseline and show where modeling one group separately pays off.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.07250": {
+            "title": "Interpretable Exercise Recommendation through Stochastic Control",
+            "authors": "Liam Cregg, John Lygeros",
+            "first_author": "Liam Cregg",
+            "url": "http://arxiv.org/abs/2612.07250v1",
+            "pdf_url": "http://arxiv.org/abs/2612.07250",
+            "publish_date": "2026-12-04",
+            "abstract": "We study the problem of personalized exercise recommendation to students in an online learning platform. We propose a framework based on partially observed Markov decision processes and item response theory to develop an interpretable model which achieves competitive performance on knowledge tracing benchmarks. A recommender based on a Monte Carlo tree search algorithm is presented. We also demonstrate that our model can be used to identify problematic questions within the question set, providing further utility to instructors.",
+            "primary_category": "cs.CY",
+            "code_url": "null"
         }
     }
 }

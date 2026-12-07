@@ -1,4 +1,4 @@
-## Updated on 2026-12-06
+## Updated on 2026-12-07
 
 ---
 
@@ -26,6 +26,10 @@
 | Date | Title | Authors | Links |
 |:----------:|:---|:---|:---:|
 | `2005-12-29` | **The Topology of Music Recommendation Networks** | Pedro Cano, Oscar Celma, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/physics/0512266) |
+| `2026-12-04` | **LLM-Enhanced Multi-Hypergraph Diffusion Network for API Recommendation** | Haobing Liu, Haishuo Han, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.07840) |
+| `2026-12-04` | **BAD: Backtracking Autoregressive Decoding in Generative Recommendation** | Zhe Li, Weiqin Yang, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.07775) |
+| `2026-12-04` | **Familiarity-Aware Score Adjustment for Recommendation: An Empirical Study Across Five Tasks** | Liang Chen | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.07549) |
+| `2026-12-04` | **Interpretable Exercise Recommendation through Stochastic Control** | Liam Cregg, John Lygeros | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.07250) |
 | `2026-12-03` | **The Price of Decoupling Recommendation and Exploration in Hybrid Policy Identification** | Kaixiang Wang, Zhaojiacheng Zhou, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.05912) |
 | `2026-12-03` | **Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation** | Ji Dai, Zhuang Zhuang, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.04884) |
 | `2026-12-03` | **MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data** | Xiaotong Yu, Joshua Y. Kim, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.04820) |
