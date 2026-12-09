@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026-12-08
+## Updated on 2026-12-09
 
 ---
 
@@ -23,6 +23,7 @@ layout: default
 | Date | Title | Authors | Links |
 |:----------:|:---|:---|:---:|
 | `2005-12-29` | **The Topology of Music Recommendation Networks** | Pedro Cano, Oscar Celma, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/physics/0512266) |
+| `2026-12-07` | **RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation** | Yuqing Liu, Huiyuan Chen, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.12107) |
 | `2026-12-07` | **AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting, and Trust in AI Recommendations** | Felicia Fang-Yi Tan, Sandeep Avula, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.11559) |
 | `2026-12-07` | **Callboard: Agent-Assisted Venue Recommendation, Publication Planning and Deadline Tracking** | Fabian Lukassen, Christoph Weisser | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.11364) |
 | `2026-12-07` | **AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence** | Wei Yang, Zihan Lin, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.11277) |
