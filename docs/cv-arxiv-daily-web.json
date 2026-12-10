@@ -22879,6 +22879,17 @@
             "abstract": "Scaling sequential recommenders through deeper stacks increases computational depth and parameter count together, raising the question of how much independent parameterization is needed to preserve recommendation performance. We introduce RecScale, a framework that combines recursive parameter sharing with depth-specific low-rank specialization, decoupling computational depth from the number of independent encoder blocks. We instantiate RecScale on attention-based HSTU and state-space Mamba-2 encoders, jointly training shared weights and adapters from scratch. Experiments on four Amazon datasets show that, at a matched effective depth of 16, sharing two blocks across eight loop iterations reduces encoder parameters by approximately 87.5%, with average relative performance losses of approximately 3-4%. Adding depth-specific specialization narrows HSTU's average NDCG@10 loss to 0.94% and yields a 1.50% gain for Mamba-2, while retaining encoder parameter reductions of at least 57.7% and 59.0%, respectively. Further analyses characterize how shared block count, adapter rank, computational depth, and loop strategy shape this trade-off. These findings show that stacking less and looping more offers a parameter-efficient alternative to independent depth expansion. Our code is available at https://github.com/KevinC2015/RecScale",
             "primary_category": "cs.IR",
             "code_url": "null"
+        },
+        "2612.13931": {
+            "title": "A Text-Attentive GCN for Scholarly Paper Recommendation on the AMiner Citation Network",
+            "authors": "Naman Chawla, Rachna Jain",
+            "first_author": "Naman Chawla",
+            "url": "http://arxiv.org/abs/2612.13931v1",
+            "pdf_url": "http://arxiv.org/abs/2612.13931",
+            "publish_date": "2026-12-08",
+            "abstract": "Researchers struggle to find relevant papers in a fast-growing literature. Text and relational signals are common inputs to paper recommenders, and we describe a pipeline that combines both. Papers form a graph whose edges come from shared authors and citations, and each paper carries term frequencyinverse document frequency (TF-IDF) features of its abstract together with bibliographic metadata. A graph convolutional network (GCN) encodes the graph, a text attention branch re-weights abstract terms, and the two outputs are fused into a paper embedding. Because the corpus has no relevance judgements, the model is trained to predict cluster-derived pseudo-labels, and recommendations are ranked by cosine similarity between embeddings. On a random subset of the AMiner citation network, the model reaches 92.2% validation accuracy on the pseudo-label task. If a candidate is relevant if it is in the same cluster as the query, the rankings have a mean reciprocal rank (MRR) of 0.902, normalised discounted cumulative gain (NDCG) of 0.927 and an AUCROC of 0.882. These results indicate that the fused embedding preserves the topical structure of the corpus and facilitates accurate label-free retrieval.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
         }
     }
 }
