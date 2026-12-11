@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026-12-10
+## Updated on 2026-12-11
 
 ---
 
@@ -23,6 +23,12 @@ layout: default
 | Date | Title | Authors | Links |
 |:----------:|:---|:---|:---:|
 | `2005-12-29` | **The Topology of Music Recommendation Networks** | Pedro Cano, Oscar Celma, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/physics/0512266) |
+| `2026-12-10` | **Open-Ended Autonomous Model Research for Recommendation Systems** | Ziqi Chen, Mohamed Hammad | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.16576) |
+| `2026-12-10` | **Beyond Asset Recurrence: Transition-Specific Evaluation for Signed Next-Basket Recommendation** | Ji-Yuan Lo, Chung-Chi Chen | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.16568) |
+| `2026-12-10` | **AgeSafer: Aligning Interests and Age-appropriate Regulation in Child-oriented Trustworthy Recommendation Systems** | Jianrui Hui, Zhi Cai, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.16555) |
+| `2026-12-10` | **Fill in the Blanks: Efficient Cloze-Based User Profiling for Personalized Recommendation** | Hongren Wang, Tianjun Wei, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.16498) |
+| `2026-12-10` | **From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation** | Yue Zhang, Jingyi Guan, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.15929) |
+| `2026-12-09` | **Geometric Signatures of Compounding Error in Sequential Recommendation** | Pervez Shaik | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.14596) |
 | `2026-12-08` | **A Text-Attentive GCN for Scholarly Paper Recommendation on the AMiner Citation Network** | Naman Chawla, Rachna Jain | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.13931) |
 | `2026-12-07` | **RecScale: Stack Less, Loop More for Parameter-Efficient Scaling in Sequential Recommendation** | Yuqing Liu, Huiyuan Chen, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.12107) |
 | `2026-12-07` | **AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting, and Trust in AI Recommendations** | Felicia Fang-Yi Tan, Sandeep Avula, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.11559) |
