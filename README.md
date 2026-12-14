@@ -1,4 +1,4 @@
-## Updated on 2026-12-13
+## Updated on 2026-12-14
 
 ---
 
@@ -26,6 +26,10 @@
 | Date | Title | Authors | Links |
 |:----------:|:---|:---|:---:|
 | `2005-12-29` | **The Topology of Music Recommendation Networks** | Pedro Cano, Oscar Celma, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/physics/0512266) |
+| `2026-12-11` | **From Technical Fit to Contributor Fit: A Human Factor-Aware Approach to Open-Source Software Project Recommendation** | Shashiwadana Nirmani, Hourieh Khalajzadeh, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.17968) |
+| `2026-12-11` | **CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation** | Kyungkeon Chung, Hyejin Lee, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.17860) |
+| `2026-12-10` | **Factorizing Sequences for Generative Recommendation** | Ahmad Bin Rabiah, Xiangyi Chen, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.17611) |
+| `2026-12-10` | **R3Coach: Reconstruction, Recommendation, and Responsive Guidance for In-situ XR Fitness Training** | Xulong Tang, Kaixing Yang, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.17565) |
 | `2026-12-10` | **Open-Ended Autonomous Model Research for Recommendation Systems** | Ziqi Chen, Mohamed Hammad | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.16576) |
 | `2026-12-10` | **Beyond Asset Recurrence: Transition-Specific Evaluation for Signed Next-Basket Recommendation** | Ji-Yuan Lo, Chung-Chi Chen | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.16568) |
 | `2026-12-10` | **AgeSafer: Aligning Interests and Age-appropriate Regulation in Child-oriented Trustworthy Recommendation Systems** | Jianrui Hui, Zhi Cai, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.16555) |

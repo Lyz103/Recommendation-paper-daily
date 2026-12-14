@@ -22956,6 +22956,50 @@
             "abstract": "When sequential recommenders feed their predictions back into the input history, an initial ranking error can affect subsequent recommendations. We study how this error propagation changes the geometry of the model's hidden states. By replacing items in observed user sequences with counterfactual alternatives, we compare continuations that return to the observed sequence with those generated autoregressively. Across three Amazon Reviews categories, autoregressive continuations remain separated from the clean trajectories and show lower retrieval accuracy. Their hidden-state paths exhibit lower bending energy and greater straightness, while moving farther from clean reference states. Together with increased manifold detour ratios, these findings are consistent with trajectories that cut across the model's natural activation manifold. To measure how nearby contexts evolve, we extend Ollivier-Ricci curvature from static item neighbourhoods to distributions of counterfactual rollout endpoints, using optimal transport to compare these distributions. The resulting trajectory-level curvature is negative on average in all three categories, indicating that nearby contexts tend to produce more widely separated future distributions. Higher static curvature of recent-history items is associated with less expansive dynamics in two categories, with substantial variation across domains. These results characterize the geometry of compounding error and provide a framework for studying the stability of sequential recommendation.",
             "primary_category": "cs.IR",
             "code_url": "null"
+        },
+        "2612.17968": {
+            "title": "From Technical Fit to Contributor Fit: A Human Factor-Aware Approach to Open-Source Software Project Recommendation",
+            "authors": "Shashiwadana Nirmani, Hourieh Khalajzadeh, Mojtaba Shahin, Xiao Liu",
+            "first_author": "Shashiwadana Nirmani",
+            "url": "http://arxiv.org/abs/2612.17968v1",
+            "pdf_url": "http://arxiv.org/abs/2612.17968",
+            "publish_date": "2026-12-11",
+            "abstract": "Finding suitable open-source software (OSS) projects is challenging as the number of available repositories continues to grow. Existing OSS project recommendation systems primarily rely on contributors' historical activities and repository characteristics to identify suitable projects. However, considering technical aspects alone may not fully capture the range of factors influencing contributors' project selection decisions. Hence, we propose a human factor-aware OSS project recommendation approach that incorporates contributors' motivations and preferred team dynamics alongside technical factors. Building on the existing GHTRec recommendation approach, we introduce a human factor compatibility module informed by our previous empirical studies of OSS practitioners. We operationalise human factors as measurable repository characteristics extracted from GitHub features such as metadata, documentation, and commit histories. We evaluated the approach through a user study involving 23 software practitioners, comparing technical factor-based and human factor-aware recommendations. Overall, 47.82% of human factor-aware recommendations received high or very high relevance ratings, compared with 33.05% of technical factor-based recommendations. Similarly, 45.22% of human factor-aware recommendations received high or very high contribution likelihood ratings, compared to 25.22% of technical factor-based recommendations. These findings demonstrate how incorporating human factors can extend OSS project recommendations beyond technical matching and improve practitioners' perceived relevance and likelihood of contributing.",
+            "primary_category": "cs.SE",
+            "code_url": "null"
+        },
+        "2612.17860": {
+            "title": "CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation",
+            "authors": "Kyungkeon Chung, Hyejin Lee, Junyoung Park",
+            "first_author": "Kyungkeon Chung",
+            "url": "http://arxiv.org/abs/2612.17860v1",
+            "pdf_url": "http://arxiv.org/abs/2612.17860",
+            "publish_date": "2026-12-11",
+            "abstract": "Agentic medication recommendation with small language models requires system support to execute actions reliably and use evidence effectively. We develop CHARMED, an EHR-based pipeline combining small-model planning and selection with deterministic execution control and candidate compression. On MIMIC-IV, the strong harness raises Qwen3-1.7B candidate recall from 0.9105 to 0.9565 and reduces invalid-action terminations from 243 to zero. Direct recovery outperforms retries and duplicate blocking in retrieval. The strong harness also improves final medication-selection F1 over the minimal harness. Top-30 compression reduces mean selector input length by 63.0% but lowers candidate recall from 0.9565 to 0.8042. Deterministic planning offers lower latency and the highest candidate recall before compression, yet this advantage does not persist after compression or yield the highest final F1. With fixed evidence from the strong-harness planner, a Qwen3-1.7B selector improves admission-averaged F1 from 0.4465 after supervised fine-tuning (SFT) to 0.4931 after group relative policy optimization (GRPO). MIMIC-III evaluation shows similar patterns. The results show how deterministic execution control, evidence compression, and task-specific post-training can support agentic medication recommendation with small language models. Effective system design requires accounting for model capabilities and failure patterns.",
+            "primary_category": "cs.LG",
+            "code_url": "null"
+        },
+        "2612.17611": {
+            "title": "Factorizing Sequences for Generative Recommendation",
+            "authors": "Ahmad Bin Rabiah, Xiangyi Chen, Julian McAuley",
+            "first_author": "Ahmad Bin Rabiah",
+            "url": "http://arxiv.org/abs/2612.17611v1",
+            "pdf_url": "http://arxiv.org/abs/2612.17611",
+            "publish_date": "2026-12-10",
+            "abstract": "A user who buys a camp stove often buys a pot next, yet a typical generative recommender trained on such purchases can still recommend other stoves. The recommender fails because the semantic ID (SID) it generates for each item is fixed from that item's content before training, so items that could substitute for each other share an SID prefix. To change which items share a prefix, interaction sequences must shape the SID of the generated item, and even then a shared prefix is symmetric and cannot record which item comes next. We therefore introduce PAIR, which factorizes the sequence. Which items are used together shapes the SID, and which item comes next shapes the ranking. The tokenizer of PAIR, PairCode, gives items used together the same first token, learned from consecutive pairs counted in either order. PAIR then re-ranks the decoded candidates with the direction of those pairs. Because the first token pools evidence across the items that share it, older history items can be represented by their first token alone, which further improves accuracy. On three datasets, PAIR improves NDCG@10 by 5.0% to 15.1% over the strongest baseline, with the largest gains on rare items.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.17565": {
+            "title": "R3Coach: Reconstruction, Recommendation, and Responsive Guidance for In-situ XR Fitness Training",
+            "authors": "Xulong Tang, Kaixing Yang, Difan Jia, Baoming Zhang, Yuxiao Wang, Omeed E. Ashtiani, Ruiyu Mao, Chandramallika Basak, Xiaohu Guo, Balakrishnan Prabhakaran, Rawan Alghofaili",
+            "first_author": "Xulong Tang",
+            "url": "http://arxiv.org/abs/2612.17565v1",
+            "pdf_url": "http://arxiv.org/abs/2612.17565",
+            "publish_date": "2026-12-10",
+            "abstract": "Low-intensity exercise has become a common choice for at-home fitness. Despite advances in immersive fitness training, existing systems still lack a unified in-situ training loop. They provide limited support for real-time self-observation and intent-driven movement selection, while corrective feedback remains difficult to act on without interrupting practice. To address these challenges, we present R$^{3}$Coach, a multi-agent in-situ extended reality (XR) system for low-intensity fitness training. Inspired by the exercise-prescription framework in physical education, R$^{3}$Coach implements a training paradigm through three agents. The Reconstruction agent reconstructs the learner's body in real time for immediate self-awareness and in-situ comparison. Recommendation uses the learner's intent and pose to retrieve previewable movements matching evolving practice goals. Responsive Guidance grounds feedback in the learner's current state and generates executable corrective transitions toward the target movement. Our evaluations provide evidence of R$^{3}$Coach's usability and potential effectiveness in supporting low-intensity fitness training while maintaining practice continuity. Code will be released upon acceptance. https://github.com/XulongT/R3Coach",
+            "primary_category": "cs.HC",
+            "code_url": "null"
         }
     }
 }
