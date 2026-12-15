@@ -23000,6 +23000,215 @@
             "abstract": "Low-intensity exercise has become a common choice for at-home fitness. Despite advances in immersive fitness training, existing systems still lack a unified in-situ training loop. They provide limited support for real-time self-observation and intent-driven movement selection, while corrective feedback remains difficult to act on without interrupting practice. To address these challenges, we present R$^{3}$Coach, a multi-agent in-situ extended reality (XR) system for low-intensity fitness training. Inspired by the exercise-prescription framework in physical education, R$^{3}$Coach implements a training paradigm through three agents. The Reconstruction agent reconstructs the learner's body in real time for immediate self-awareness and in-situ comparison. Recommendation uses the learner's intent and pose to retrieve previewable movements matching evolving practice goals. Responsive Guidance grounds feedback in the learner's current state and generates executable corrective transitions toward the target movement. Our evaluations provide evidence of R$^{3}$Coach's usability and potential effectiveness in supporting low-intensity fitness training while maintaining practice continuity. Code will be released upon acceptance. https://github.com/XulongT/R3Coach",
             "primary_category": "cs.HC",
             "code_url": "null"
+        },
+        "2612.22583": {
+            "title": "Social Media Analysis in the Transformers Era: Insights and Recommendations from a COVID-19 Case Study on Multilingual Sentiment Analysis",
+            "authors": "Tristan Naidoo, Neil Ferguson, Jose Camacho-Collados",
+            "first_author": "Tristan Naidoo",
+            "url": "http://arxiv.org/abs/2612.22583v1",
+            "pdf_url": "http://arxiv.org/abs/2612.22583",
+            "publish_date": "2026-12-14",
+            "abstract": "Sentiment analysis is widely applied to social media data in interdisciplinary research, including public health. Despite recent advances in NLP, many such analyses still rely on traditional methods, such as lexicons, highlighting a disconnect between non-expert users and NLP research. To address this gap, we provide recommendations across various categories to support non-expert users in selecting appropriate methods. These recommendations are informed by a COVID-19 case study that we conducted, which reflects a real-world applied setting. Using a curated, multilingual dataset of annotated tweets, we compare various commonly used approaches, including those based on transformer-based language models. Our findings show that fine-tuned encoder LMs offer the strongest performance, while LLMs remain competitive when prompted effectively. However, amongst other requirements, fine-tuning encoder LMs depends on the availability of sufficient data and expertise. In their absence, LLMs offer a viable alternative.",
+            "primary_category": "cs.CL",
+            "code_url": "null"
+        },
+        "2612.22478": {
+            "title": "RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation",
+            "authors": "Yue He, Huangwei Chen, Zuyi Long, Tianyu Lin, Yumeng Guo, Feiwei Qin, Zhu Zhu",
+            "first_author": "Yue He",
+            "url": "http://arxiv.org/abs/2612.22478v1",
+            "pdf_url": "http://arxiv.org/abs/2612.22478",
+            "publish_date": "2026-12-14",
+            "abstract": "Medication recommendation is an important task in clinical decision support, aiming to identify a safe medication set for the target visit. Existing methods have improved predictive performance and medical reasoning. However, most methods still provide limited traceable evidence for specific medication choices and make little distinction among different medication needs. To address these limitations, we propose RxMAS, an evidence-driven multi-agent system for traceable medication recommendation. RxMAS treats the complete medication set as the decision unit in a hierarchical candidate space that distinguishes the continuation of current medications from the selection of additional medications. A dual-source evidence mechanism integrates empirical prescribing evidence with medical knowledge evidence. The resulting evidence is used to assess candidate medication combinations in terms of therapeutic goal coverage, support from prescribing priors, and patient-specific safety risks. The system links medication inclusion or exclusion decisions to supporting evidence, establishing a traceable evidence trail for an auditable recommendation report. Experiments on MIMIC-III and MIMIC-IV show that RxMAS improves medication recommendation performance and effectively controls drug-drug interaction risk.",
+            "primary_category": "cs.AI",
+            "code_url": "null"
+        },
+        "2612.22474": {
+            "title": "Mesoscopic Analysis for Opinion-Network Coevolution under Algorithmic Recommendation",
+            "authors": "Junning Zhao, Kazutoshi Sasahara, Yu Chen",
+            "first_author": "Junning Zhao",
+            "url": "http://arxiv.org/abs/2612.22474v1",
+            "pdf_url": "http://arxiv.org/abs/2612.22474",
+            "publish_date": "2026-12-14",
+            "abstract": "Recommendation supplies opinion exposure and replacement targets through the same list, raising the question of how shared exposure organizes the relative dynamics of social influence and social selection. We derive a deterministic node-edge measure map for bounded-confidence dynamics with Hegselmann-Krause averaging or Deffuant selection and weighted recommendation, using a finite-exposure closure to average opinion updates and paired edge replacement over the same finite followee and recommendation lists. We show that for influence rate $\u03b1$ and rewiring rate $q$, the leading small-update evolution depends on $r=q/\u03b1$ at scaled time $\u03c4=\u03b1t$, with recommendation, confidence, list lengths, and initial state fixed. In the $\u03b5=0.4$ scan, strong opinion-based recommendation increases both node and edge integrated energy-relaxation times relative to random recommendation, with a larger proportional node increase and hence a lower edge-to-node relaxation-time ratio. Matched microscopic comparisons reproduce this contrast at $r=2$. Across $N=250$ to $4000$ at the same confidence and relative rate, all three recommendation rules retain differentiated opinions and preferential concordant pairing on average despite their different relative responses. Remaining discrepancies in node relaxation times and sensitivity of terminal peak predictions to numerical representation motivate richer conditional closures and a description of terminal-state selection and its finite-system variability.",
+            "primary_category": "physics.soc-ph",
+            "code_url": "null"
+        },
+        "2612.22270": {
+            "title": "Automated Knowledge Graph Construction for Job Recommendation",
+            "authors": "Roan Schellingerhout, Mesut Kaya, Toine Bogers, Francesco Barile, Nava Tintarev",
+            "first_author": "Roan Schellingerhout",
+            "url": "http://arxiv.org/abs/2612.22270v1",
+            "pdf_url": "http://arxiv.org/abs/2612.22270",
+            "publish_date": "2026-12-14",
+            "abstract": "Graph neural networks (GNNs) have become increasingly popular for job recommendation in recent years, due to their strong ranking performance and ability to incorporate structured and unstructured data. However, these models require graphs as input, which can be costly to create. To alleviate this downside, we introduce a pipeline that makes use of large language models (LLMs) to automatically generate knowledge graphs from textual data. We then train and evaluate a GNN on the graphs generated by three different LLMs using three different prompting strategies and compare its performance to traditional text-based models. We also evaluate the user- and provider-side fairness of the GNN trained on the different model-prompt combinations and again compare to text-only baselines. Our results show that a GNN trained on automatically generated knowledge graphs strongly outperforms text-only baselines in terms of ranking performance, while showing varying levels of user- and provider-side fairness depending on the configuration.",
+            "primary_category": "cs.AI",
+            "code_url": "null"
+        },
+        "2612.22090": {
+            "title": "Evolving Structural Unfairness Diagnosis in Dynamic Recommendation Graphs via Counterfactual Learning",
+            "authors": "Yicong Li, Daheng Zhu, Cheng Chen, Kaize Shi, Shuaiqi Liu, Shuai Xu, Tianzi Zang",
+            "first_author": "Yicong Li",
+            "url": "http://arxiv.org/abs/2612.22090v1",
+            "pdf_url": "http://arxiv.org/abs/2612.22090",
+            "publish_date": "2026-12-14",
+            "abstract": "Dynamic recommendation systems rely on evolving user-item interaction graphs and increasingly shape users' exposure and opportunities over time. Although recent studies have investigated fairness-aware dynamic graph learning, most of them focus on mitigating prediction disparity at individual snapshots, leaving the temporal formation mechanism of unfairness insufficiently explored. This limitation is particularly important in dynamic recommendation, where unfairness is not merely a static outcome but can be gradually amplified through evolving interactions, degree accumulation, and neighborhood dependencies. However, diagnosing such evolving unfairness is challenging because it requires distinguishing the effects of temporal structural changes from ordinary prediction variation, identifying the stages at which disparity emerges, and localizing the structural factors that contribute to its formation. To address this problem, we propose CLiF-DyG, a temporal counterfactual learning framework for diagnosing evolving unfairness in dynamic recommendations. CLiF-DyG constructs factual and counterfactual structural trajectories within a temporal horizon and compares their prediction distributions via energy distance, to capture temporal diagnostic signals and learn local responsibility scores. Experiments on three public datasets show that CLiF-DyG provides explainable unfairness diagnosis and supports targeted structural intervention, achieving disparity reduction while preserving competitive hit-based performance. The code is available in https://anonymous.4open.science/r/CLiF-DyG/",
+            "primary_category": "cs.LG",
+            "code_url": "null"
+        },
+        "2612.21865": {
+            "title": "Enhancing Transition Pattern Memorization and Generalization in Generative Recommendation",
+            "authors": "Yuhao Ke, Hongsen Chen, Jingye Li, Xinbo Chen, Binquan Wu, Boyuan Li, Bin Deng, Xidi Cai, Shaowei Zhang, Qianli Ma",
+            "first_author": "Yuhao Ke",
+            "url": "http://arxiv.org/abs/2612.21865v1",
+            "pdf_url": "http://arxiv.org/abs/2612.21865",
+            "publish_date": "2026-12-14",
+            "abstract": "Autoregressive generative recommendation (AGR) based on semantic IDs (SIDs) promotes knowledge sharing and generalization via shared tokens but may hinder transition pattern memorization due to weaker item distinctions. Meanwhile, most recommendations involve unseen transitions, which models predict far less accurately than seen ones, making generalization crucial to overall performance. To this end, we propose TMGRec, comprising TMGRec-B and a collaborative retrieval-augmented generation module CRAG. In TMGRec-B, we encode user histories with textual soft tokens and condense them into a generalizable global semantic interest driven by query-based aggregation and semantic contrastive learning. Guided by this interest, the decoder models local collaborative transitions using the SIDs of recently interacted items as its conditional prefix to enhance memorization. Furthermore, CRAG organizes each training sample's semantic interest, target item, and model predictions into a retrievable collaborative memory bank. Through local and global retrieval, it expands the candidate space and then adaptively integrates collaborative evidence based on relevance, reliability, and prediction confidence to enhance predictions. By jointly enhancing transition pattern memorization and generalization, TMGRec outperforms 26 baselines across 4 datasets, achieving a 26.4% relative gain in N@10 over the strongest baseline. Moreover, CRAG is a plug-and-play module applicable across diverse recommendation models. Code is available at https://anonymous.4open.science/r/AllRec_TMGRec-8C06/.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.21787": {
+            "title": "Personalized Visual Representation Alignment for Generative Multimodal Recommendation",
+            "authors": "Seonwoo Choi, Kibum Kim, Chanyoung Park, Donghyun Kim",
+            "first_author": "Seonwoo Choi",
+            "url": "http://arxiv.org/abs/2612.21787v1",
+            "pdf_url": "http://arxiv.org/abs/2612.21787",
+            "publish_date": "2026-12-14",
+            "abstract": "With the development of Vision-Language Models (VLMs) for multimodal understanding, recommender systems have increasingly leveraged them to process heterogeneous sources of user-interacted items for recommendation. By fine-tuning VLMs on user interaction data, prior works have adapted these models to capture user preferences, enabling personalized multimodal recommendation. Despite these advances, however, we identify two key limitations: 1) the visual features directly extracted by vision encoders (e.g., CLIP) are insufficient for capturing personalized user preferences, as such encoders are generally trained for generic visual perception rather than capturing user-specific preferences; and 2) existing VLM-based methods often underutilize visual features of user-interacted items in later LLM layers, relying instead on textual descriptions for recommendation -- an unexpected bias that diminishes the contribution of visual features. To address these two limitations, we propose PerVRA, a VLM-based recommendation model consisting of a Personalized Visual Representation Learning (PVRL) module and a Personalized Multimodal Alignment (PMA) module. Specifically, we employ dual contrastive learning, where each module is equipped with its own contrastive objective: The PVRL module learns personalized visual features from user interaction history, while the PMA module enhances the contribution of visual features to the VLMs by explicitly aligning them with text features. Extensive experiments on real-world Amazon and H&M Fashion datasets demonstrate that PerVRA consistently outperforms strong VLM-based methods over diverse personalized tasks. Moreover, our ablation studies show that addressing these two limitations is critical for building effective VLM-based recommender systems.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.21696": {
+            "title": "Return of the Graph: Cost-Effective Large-k ANNS for Production Search and Recommendation",
+            "authors": "Qiao Liang, Zhiguang Chen, Yue Yu, Nong Xiao",
+            "first_author": "Qiao Liang",
+            "url": "http://arxiv.org/abs/2612.21696v1",
+            "pdf_url": "http://arxiv.org/abs/2612.21696",
+            "publish_date": "2026-12-14",
+            "abstract": "Production search and recommendation return hundreds to thousands of results for downstream reranking. Existing disk-based ANNS systems then spend most I/Os fetching on-disk full-precision vectors of candidates already discovered, which lowers throughput and raises latency. Under typical search and recommendation settings, adjacency lists take most of a graph index's space. RevANN keeps vectors in DRAM and packs the adjacency lists of nearby vectors into shared SSD pages. At 90% recall it serves 4.8 to 10x the QPS per dollar of Helmsman and PipeANN, and matches in-memory HNSW's (0.7 to 1.1x) with 4 to 10x less DRAM.",
+            "primary_category": "cs.DB",
+            "code_url": "null"
+        },
+        "2612.21573": {
+            "title": "HabitSim: Habit-Aware LLMs for User Simulation in Short-Video Recommendation",
+            "authors": "Zhipeng Yi, Ruizi Wang, Chen Xu, Chuyuan Wang, Xiaoshuang Chen, Kaiqiao Zhan, Yongqi Liu, Wenjie Wang",
+            "first_author": "Zhipeng Yi",
+            "url": "http://arxiv.org/abs/2612.21573v1",
+            "pdf_url": "http://arxiv.org/abs/2612.21573",
+            "publish_date": "2026-12-14",
+            "abstract": "The emergence of Large Language Models (LLMs) has made user simulation a promising paradigm for evaluating recommendation strategies without costly online experiments. Short-video recommendation is especially challenging because users watch continuous video sequences within each visit while exhibiting persistent consumption patterns across sessions. Existing LLM-based simulators rely on prompting or token-level fine-tuning to model item-level or single-session responses, leaving cross-session behavioral consistency unmodeled in the training objective. Through an empirical analysis of longitudinal short-video logs, we observe substantial cross-session persistence in user consumption intensity. Grounded in economic habit-formation theory, where past consumption accumulates into a habit stock that shapes current utility, we propose HabitSim, a habit-aware LLM user simulator. HabitSim formulates a surrogate reward that integrates concave intra-session gratification utility with a session-level habit bonus governed by the user's historical habit stock. To make parameter estimation reliable on real-world interaction logs, we introduce a multi-task denoising module that extracts a calibrated engagement target from noisy click and completion feedback, and design a reliability-weighted hybrid reward that interpolates between population-level and personalized utility parameters according to user-level data support. Initialized via supervised fine-tuning, HabitSim optimizes session-level watch-time trajectories with Group Relative Policy Optimization (GRPO). Extensive experiments on two real-world datasets demonstrate that HabitSim outperforms traditional watch-time predictors and representative LLM-based simulators across video-level, session-level, and distributional metrics, while providing informative signals for downstream policy analysis and cold-start recommendation.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.21451": {
+            "title": "Latent Readouts for LLM-Based Recommendation",
+            "authors": "Zesheng Li, Shan Chen, Chengchang Pan, Honggang Qi",
+            "first_author": "Zesheng Li",
+            "url": "http://arxiv.org/abs/2612.21451v1",
+            "pdf_url": "http://arxiv.org/abs/2612.21451",
+            "publish_date": "2026-12-14",
+            "abstract": "Language-model recommenders form latent states by feeding back hidden states or generating preliminary recommendations. Can the title decoder form these states as it reads the interaction history? ReadRec appends learned readouts to the history prompt. Causal attention lets each readout gather evidence from the history. Next-title prediction trains the readouts and decoder jointly. We derive how the readouts depend on historical tokens and how title supervision updates their queries. On three product domains, ReadRec improves all four metrics over the corresponding decoder baseline under both decoding settings. It leads IntuRec in 11 of 12 comparisons under B decoding and all 12 under D. Four readouts add 6,144 parameters to a 1.5B decoder. ReadRec reaches 2.65--2.68 times IntuRec's online throughput on an A800 and uses 50.2% fewer parameters in its online recommendation pipeline. The code is available at https://github.com/LIZESHENG13/ReadRec.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.20909": {
+            "title": "TopoSID: Topological Pairwise Alignment for Semantic ID in Generative Recommendation",
+            "authors": "Sirui Chen, Yi Xu, Hao Deng, Yuan Gao, Yu Zhang, Xiaoyi Zeng, Jinxin Hu, Can Wang, Jiawei Chen",
+            "first_author": "Sirui Chen",
+            "url": "http://arxiv.org/abs/2612.20909v1",
+            "pdf_url": "http://arxiv.org/abs/2612.20909",
+            "publish_date": "2026-12-13",
+            "abstract": "Generative recommendation (GR) assigns each item a discrete Semantic ID (SID) via vector quantization and autoregressively predicts user preferences. However, existing quantization methods optimize purely pointwise reconstruction objectives, entirely ignoring the pairwise relational topology between items that is fundamental to recommendation quality. We propose TopoSID, a topological pairwise alignment framework for SID construction that explicitly injects inter-item relational structure into the discrete token space. TopoSID constructs an interaction graph and an attribute graph to capture collaborative and attribute-based item relationships, and defines a parameter-free multi-order topological similarity score that captures structural information theoretically equivalent to GCN propagation, yet avoids the optimization conflicts and scalability bottlenecks of jointly training a graph network. This score is then used as pairwise alignment objectives, supervising SID similarities to reflect high-order graph topology. Extensive experiments demonstrate that TopoSID generally improves recommendation quality across multiple tokenizer backbones, and an online A/B test on an advertising platform confirms significant gains in revenue (+1.77%), ROI (+2.90%), and GMV (+4.64%) with zero additional inference latency.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.20599": {
+            "title": "Algorithmic Platforms as Adaptive Agents in Social Systems: An LLM-Assisted Structured Review to Inform Agent-Based Simulation of Social Media Recommendation",
+            "authors": "Sumit Mukherjee, Ant\u00f3nio Fonseca",
+            "first_author": "Sumit Mukherjee",
+            "url": "http://arxiv.org/abs/2612.20599v1",
+            "pdf_url": "http://arxiv.org/abs/2612.20599",
+            "publish_date": "2026-12-13",
+            "abstract": "Social-media feeds are produced by recommender systems that learn from the behaviour they help to shape, so the effects of a feed algorithm cannot be read off from short experiments or from models that treat the algorithm as a fixed filter. Agent-based models (ABMs) can represent this coupling, but the literature that informs them is divided between opinion-dynamics models with stylised algorithms and recommender-system simulators with simple users. As preparatory work for an ABM of the interaction between social-media users and platforms, we review 41 papers retrieved from Web of Science and Scopus at the intersection of recommender systems, social media, simulation and agents. Information was extracted from each paper with a large language model (LLM) and checked by hand against the full texts. We organise the corpus into five themes and record how the models use empirical data; of the 24 papers whose main contribution is a simulation or opinion-dynamics model, 11 rely on synthetic data alone. We also propose a four-stage abstraction of platform curation, consisting of candidate retrieval, relevance scoring, diversity re-ranking and policy filtering, grounded in published descriptions of industrial recommenders. None of the reviewed models combines all four stages, and most reduce curation to a single ranking or selection rule. The review closes with five gaps, the design guidelines they suggested, and an account of how those guidelines were revised when the companion model was built.",
+            "primary_category": "cs.SI",
+            "code_url": "null"
+        },
+        "2612.19841": {
+            "title": "Lim-PO: Replacing Reinforcement Learning with Fine-Tuning for Generative Recommendation",
+            "authors": "Ziyun Huang",
+            "first_author": "Ziyun Huang",
+            "url": "http://arxiv.org/abs/2612.19841v1",
+            "pdf_url": "http://arxiv.org/abs/2612.19841",
+            "publish_date": "2026-12-12",
+            "abstract": "Generative recommendation has become an important direction in recommender systems. During reinforcement learning (RL) alignment of end-to-end generative recommenders, however, low signal-to-noise ratios and sparse rewards limit the gains from RL. The prevailing view is that these difficulties can be addressed by improving RL algorithms or by using a ranking model to provide additional supervision.   Our main theorem shows that, for a range of RL algorithms including GRPO, supervised fine-tuning can fully reproduce their effects in no-thinking generative recommenders at substantially lower cost. Its weights are given by a function that depends solely on the probabilities of trajectories with nonzero reward. We call this family of methods Lim-PO. Our experiments demonstrate significant gains in both training performance and efficiency. These results suggest a new approach to designing post-training algorithms for generative recommendation.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.19766": {
+            "title": "FacetRec: Composing Preference Facets for Sequential Recommendation",
+            "authors": "Zesheng Li, Chengchang Pan, Zhixuan Qi, Honggang Qi",
+            "first_author": "Zesheng Li",
+            "url": "http://arxiv.org/abs/2612.19766v1",
+            "pdf_url": "http://arxiv.org/abs/2612.19766",
+            "publish_date": "2026-12-12",
+            "abstract": "A user's history supports different next items through different combinations of observations. A single scoring vector ties every candidate to the same preference summary. We introduce FacetRec, which carries complementary preference facets from historical evidence to candidate ranking. Queries anchored in the latest contextual state and history mean allocate evidence competitively within the final encoder layer. Log-sum-exp composition lets each candidate draw support from the facets that match it. Next-item cross-entropy trains the entire model jointly. We characterize evidence allocation and show that composition induces a catalog mixture whose gradients distribute target support across facets. Experiments on Amazon Beauty, Toys, Sports, and Yelp achieve state-of-the-art performance, improving Hit@20 by up to 17.93% and NDCG@20 by up to 18.47% over the strongest baselines. The facet readout adds 132 stored parameters and reduces measured matrix and attention FLOPs by 15.18% on Beauty. These results establish complementary preference composition as a compact architecture for accurate sequential recommendation.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.19667": {
+            "title": "Narratives as Guidance Paths: Interest Elicitation for Proactive Recommendation",
+            "authors": "Denghui Geng, Hongru Hou, Tiehua Mei, Jinhui Huang, Hengrui Chen, Ao Xu, Jiaqing Liang, Deqing Yang",
+            "first_author": "Denghui Geng",
+            "url": "http://arxiv.org/abs/2612.19667v1",
+            "pdf_url": "http://arxiv.org/abs/2612.19667",
+            "publish_date": "2026-12-12",
+            "abstract": "Proactive recommendation aims to guide users beyond their existing preferences and cultivate interest in target items. Existing approaches typically achieve this goal through sequences of intermediate item recommendations that progressively bridge users' current preferences to target items. However, such item-centric guidance requires repeated interactions and offers limited flexibility in shaping personalized guidance. We therefore introduce a new paradigm for proactive recommendation that guides users toward target items through a single personalized narrative, termed Narrative-Guided Interest Elicitation (NGIE). However, direct LLM generation often produces repetitive preference justifications or static item descriptions, failing to effectively stimulate further exploration. To address this challenge, NGIE introduces a narrative-guidance harness that enhances LLMs' persuasive effectiveness along three complementary dimensions. Preference-grounded content selection establishes connections between user preferences and target items. Interest-oriented narrative planning orchestrates a progressive persuasion process. Conversational style realization transforms the planned content into natural and engaging narratives. Moreover, we develop an evaluation framework to assess the quality and guiding effectiveness of the narratives. Extensive experiments across three datasets demonstrate that NGIE improves both content quality and guidance effectiveness. Our anonymized code repository is available at https://anonymous.4open.science/r/NGIE-DB5B/ngie_code.",
+            "primary_category": "cs.AI",
+            "code_url": "null"
+        },
+        "2612.19560": {
+            "title": "SAFIB: Spectral Adaptive Fusion with Information Bottleneck for Incomplete Multimodal Recommendation",
+            "authors": "Lei Zhang, Sangqi Zhu, Jianxin Zhang, Yuanyuan Ge, Haipeng Yang, Fubo Sun, Hongke Zhao, Likang Wu",
+            "first_author": "Lei Zhang",
+            "url": "http://arxiv.org/abs/2612.19560v1",
+            "pdf_url": "http://arxiv.org/abs/2612.19560",
+            "publish_date": "2026-12-12",
+            "abstract": "Multimodal recommender systems enhance collaborative recommendation by exploiting visual and textual content signals, yet item modalities are frequently incomplete in real-world scenarios due to sensor failures, limited annotations and privacy constraints. Existing incomplete-modality methods mitigate performance degradation mainly via feature completion or invariant representation learning. However, they typically operate on holistic modality embeddings and fail to characterize the uneven reliability of fine-grained spectral components under missing conditions, leaving semantic misalignment and cross-modal noise largely underexplored. To address these limitations, we propose SAFIB, a spectral adaptive fusion framework regularized by a frequency-domain information bottleneck. SAFIB decomposes graph-enhanced multimodal representations into modality-wise spectral bands, where frequency components of different orders capture semantic signals at distinct granularities. To improve robustness, we introduce spectral band masking with consistency regularization to reduce the model's sensitivity to unstable frequency components. We further design an adaptive fusion module coupled with frequency-domain information bottleneck regularization, which adaptively emphasizes informative bands while suppressing excessive amplification of redundant and noisy signals. A cross-modal spectral alignment objective is also employed to enforce frequency-wise semantic consistency across modalities. Extensive experiments on three real-world datasets under both missing-modality and cold-start settings demonstrate that SAFIB consistently outperforms state-of-the-art multimodal and incomplete-modality baselines.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.19525": {
+            "title": "DIGEST: Personalized Counterfactual Diet Recommendation with a Gut-Brain Explainable Structural Twin",
+            "authors": "Yasamin Moghaddas, Arshia Ilaty, Amir M. Rahmani",
+            "first_author": "Yasamin Moghaddas",
+            "url": "http://arxiv.org/abs/2612.19525v1",
+            "pdf_url": "http://arxiv.org/abs/2612.19525",
+            "publish_date": "2026-12-12",
+            "abstract": "Gastrointestinal (GI) and mental-health (MH) symptoms are closely linked, and diet affects both, yet patients respond differently to the same food. Choosing a patient's next food requires predicting both outcomes for foods the patient has not eaten. We propose DIGEST (DIet recommendation with a Gut-brain Explainable Structural Twin), an interpretable model that scores every food on a menu for both outcomes. A shared ridge model over named nutrient and FODMAP (fermentable oligo-, di- and monosaccharides and polyols) features predicts next-step symptoms, and an online ridge layer adapts it to each patient over the same food properties, using only earlier outcomes. Because real records lack outcomes for uneaten foods, we evaluate DIGEST on a synthetic benchmark with a sourced 36-food catalog, nutrient and FODMAP-component measurements where available, randomized logging, and oracle outcomes for every candidate. On 6,750 held-out patients in 45 cohorts, DIGEST matched the oracle-best food in 39.5% of decisions, against 30.0-31.5% for adapted DoFlow, G-Net, G-Transformer and Causal Transformer, and lowered expected regret by 37-43% with 390 shared parameters instead of 27,000-81,000. The property-level patient layer drives the gain: a per-food patient layer was 9.2 points worse, and adding DIGEST's layer to the neural baselines brought them within 0.6-1.6 points. A GI/MH weight learned from a few preference questions lowered regret further, and exact contrastive explanations show why one food is recommended instead of another. These simulation results show how the design behaves when its assumptions hold, not clinical effectiveness.",
+            "primary_category": "cs.LG",
+            "code_url": "null"
+        },
+        "2612.18630": {
+            "title": "musicspace: Interactive Visualization of Music Recommendation Embedding Spaces",
+            "authors": "Shober Akbari, Sebastian Kleber, Jonas Konzack, Mattis Schulte, Christoph P. Neumann",
+            "first_author": "Shober Akbari",
+            "url": "http://arxiv.org/abs/2612.18630v1",
+            "pdf_url": "http://arxiv.org/abs/2612.18630",
+            "publish_date": "2026-12-11",
+            "abstract": "Music streaming platforms like Spotify rely on complex recommendation algorithms that operate in high-dimensional embedding spaces, often creating a black box effect in which neither listeners nor artists can see how tracks are surfaced, ranked, or suppressed. This opacity allows platforms to quietly abuse these algorithms, as the years-long controversy over commissioned ghost artists and the alleged Perfect Fit Content program on Spotify shows, sustainably breaking users' trust in these systems. This paper presents musicspace, an attempt at restoring that trust by letting users directly interact with these abstract embedding spaces. Rather than a ranked feed of opaque suggestions, users are given a navigable map of the full musical embeddings, making regions that ranked systems tend to leave unseen, seen, turning algorithmic recommendation into an interactive, transparent experience explorable on their own terms.",
+            "primary_category": "cs.AI",
+            "code_url": "null"
+        },
+        "2612.18529": {
+            "title": "Is Point-of-Interest Recommendation Research Using the Right Data?",
+            "authors": "Linus W. Dietz, Pablo S\u00e1nchez, Alejandro Bellog\u00edn",
+            "first_author": "Linus W. Dietz",
+            "url": "http://arxiv.org/abs/2612.18529v1",
+            "pdf_url": "http://arxiv.org/abs/2612.18529",
+            "publish_date": "2026-12-11",
+            "abstract": "Point-of-interest (POI) recommenders help users decide which landmarks, restaurants, and other venues to visit. They are typically developed on mobility data sets derived from location-based social networks or online review platforms. However, none of these data sets was collected for this purpose. Their coverage, user base, and the kinds of interactions they record are shaped by the platform that produced them. For instance, online reviews are mostly written after great or awful experiences. To expose the problem, we analyze six data sets widely used in travel planning or POI recommendation and separate the check-ins of travelers from those of locals with a simple, universal heuristic. We find that coverage is uneven: only a handful of destinations (i.e., metropolitan areas), almost all in North America, Europe, and Asia, pass one million interactions. The share of travelers in a destination depends more on the platform than on the place, and it hardly changes with the season. Travelers leave sparser and spatially tighter traces than locals, and this difference between user groups outweighs the effect of how touristic a destination is. Common $k$-core preprocessing shifts the balance further toward locals and, when applied per destination, removes nearly all travelers. Validating the share of travelers among each destination's users against official visitor statistics for 110 destinations yields only weak to moderate rank correlations, and the best-matching data set differs by continent. Taken together, these data sets offer a partial, platform-dependent picture of user behavior. We recommend that POI recommendation studies report who is in their data, treat travelers and locals separately, and be aware of the pitfalls of the data sets until more representative data becomes available.",
+            "primary_category": "cs.SI",
+            "code_url": "null"
         }
     }
 }

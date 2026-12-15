@@ -1,4 +1,4 @@
-## Updated on 2026-12-14
+## Updated on 2026-12-15
 
 ---
 
@@ -26,6 +26,25 @@
 | Date | Title | Authors | Links |
 |:----------:|:---|:---|:---:|
 | `2005-12-29` | **The Topology of Music Recommendation Networks** | Pedro Cano, Oscar Celma, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/physics/0512266) |
+| `2026-12-14` | **Social Media Analysis in the Transformers Era: Insights and Recommendations from a COVID-19 Case Study on Multilingual Sentiment Analysis** | Tristan Naidoo, Neil Ferguson, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.22583) |
+| `2026-12-14` | **RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation** | Yue He, Huangwei Chen, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.22478) |
+| `2026-12-14` | **Mesoscopic Analysis for Opinion-Network Coevolution under Algorithmic Recommendation** | Junning Zhao, Kazutoshi Sasahara, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.22474) |
+| `2026-12-14` | **Automated Knowledge Graph Construction for Job Recommendation** | Roan Schellingerhout, Mesut Kaya, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.22270) |
+| `2026-12-14` | **Evolving Structural Unfairness Diagnosis in Dynamic Recommendation Graphs via Counterfactual Learning** | Yicong Li, Daheng Zhu, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.22090) |
+| `2026-12-14` | **Enhancing Transition Pattern Memorization and Generalization in Generative Recommendation** | Yuhao Ke, Hongsen Chen, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.21865) |
+| `2026-12-14` | **Personalized Visual Representation Alignment for Generative Multimodal Recommendation** | Seonwoo Choi, Kibum Kim, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.21787) |
+| `2026-12-14` | **Return of the Graph: Cost-Effective Large-k ANNS for Production Search and Recommendation** | Qiao Liang, Zhiguang Chen, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.21696) |
+| `2026-12-14` | **HabitSim: Habit-Aware LLMs for User Simulation in Short-Video Recommendation** | Zhipeng Yi, Ruizi Wang, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.21573) |
+| `2026-12-14` | **Latent Readouts for LLM-Based Recommendation** | Zesheng Li, Shan Chen, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.21451) |
+| `2026-12-13` | **TopoSID: Topological Pairwise Alignment for Semantic ID in Generative Recommendation** | Sirui Chen, Yi Xu, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.20909) |
+| `2026-12-13` | **Algorithmic Platforms as Adaptive Agents in Social Systems: An LLM-Assisted Structured Review to Inform Agent-Based Simulation of Social Media Recommendation** | Sumit Mukherjee, António Fonseca | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.20599) |
+| `2026-12-12` | **Lim-PO: Replacing Reinforcement Learning with Fine-Tuning for Generative Recommendation** | Ziyun Huang | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.19841) |
+| `2026-12-12` | **FacetRec: Composing Preference Facets for Sequential Recommendation** | Zesheng Li, Chengchang Pan, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.19766) |
+| `2026-12-12` | **Narratives as Guidance Paths: Interest Elicitation for Proactive Recommendation** | Denghui Geng, Hongru Hou, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.19667) |
+| `2026-12-12` | **SAFIB: Spectral Adaptive Fusion with Information Bottleneck for Incomplete Multimodal Recommendation** | Lei Zhang, Sangqi Zhu, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.19560) |
+| `2026-12-12` | **DIGEST: Personalized Counterfactual Diet Recommendation with a Gut-Brain Explainable Structural Twin** | Yasamin Moghaddas, Arshia Ilaty, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.19525) |
+| `2026-12-11` | **musicspace: Interactive Visualization of Music Recommendation Embedding Spaces** | Shober Akbari, Sebastian Kleber, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.18630) |
+| `2026-12-11` | **Is Point-of-Interest Recommendation Research Using the Right Data?** | Linus W. Dietz, Pablo Sánchez, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.18529) |
 | `2026-12-11` | **From Technical Fit to Contributor Fit: A Human Factor-Aware Approach to Open-Source Software Project Recommendation** | Shashiwadana Nirmani, Hourieh Khalajzadeh, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.17968) |
 | `2026-12-11` | **CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation** | Kyungkeon Chung, Hyejin Lee, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.17860) |
 | `2026-12-10` | **Factorizing Sequences for Generative Recommendation** | Ahmad Bin Rabiah, Xiangyi Chen, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.17611) |
