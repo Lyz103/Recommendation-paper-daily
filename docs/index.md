@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026-12-16
+## Updated on 2026-12-17
 
 ---
 
@@ -23,6 +23,7 @@ layout: default
 | Date | Title | Authors | Links |
 |:----------:|:---|:---|:---:|
 | `2005-12-29` | **The Topology of Music Recommendation Networks** | Pedro Cano, Oscar Celma, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/physics/0512266) |
+| `2026-12-15` | **Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates** | Lawrence Liu, Wenjie Hu, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.25623) |
 | `2026-12-15` | **A Framework for Skill Gap Detection and Training Recommendation Using Large Language Models and Reasoning** | Cedric Pruski, Celia Da Costa Pereira, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.24647) |
 | `2026-12-14` | **Social Media Analysis in the Transformers Era: Insights and Recommendations from a COVID-19 Case Study on Multilingual Sentiment Analysis** | Tristan Naidoo, Neil Ferguson, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.22583) |
 | `2026-12-14` | **RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation** | Yue He, Huangwei Chen, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.22478) |
