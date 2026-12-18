@@ -23,6 +23,9 @@ layout: default
 | Date | Title | Authors | Links |
 |:----------:|:---|:---|:---:|
 | `2005-12-29` | **The Topology of Music Recommendation Networks** | Pedro Cano, Oscar Celma, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/physics/0512266) |
+| `2026-12-17` | **FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation** | Xiao Chen, Xiangmeng Wang, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.28814) |
+| `2026-12-17` | **Generalize or Remember? Rethinking Generative Recommendation from a Data-Centric Perspective** | Yu Wang, Yonghui Yang, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.28748) |
+| `2026-12-17` | **Injecting Flashback-Style Spatio-Temporal Signals into Self-Attention for POI Recommendation** | Yijie Zhang, Congcong Ma | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.28530) |
 | `2026-12-17` | **Rule-based decision support for empiric antibiotic prescribing: a proof-of-concept study of explicit recommendation boundaries** | Francisco J. Gárate, Paloma Chausa, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.28283) |
 | `2026-12-16` | **Challenges and Solutions: Scaling LLM-Native Generative Retrieval to Large-scale In-Feed Recommendations** | Wenhan Gao, Sourabh Kulkarni, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.27628) |
 | `2026-12-16` | **Understanding Distribution Structure on Calibrated Recommendation Systems: A Study on Genre-Based Movie Recommendation** | Diego Correa da Silva, Denis Robson Dantas Boaventura, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.27576) |
