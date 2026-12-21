@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026-12-20
+## Updated on 2026-12-21
 
 ---
 
@@ -23,6 +23,10 @@ layout: default
 | Date | Title | Authors | Links |
 |:----------:|:---|:---|:---:|
 | `2005-12-29` | **The Topology of Music Recommendation Networks** | Pedro Cano, Oscar Celma, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/physics/0512266) |
+| `2026-12-18` | **Degree-Corrected Motif Closure for Graph Contrastive Recommendation** | Muhammad Naeem, Jian Yu, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.30399) |
+| `2026-12-18` | **Multi-Relational Dependency Recovery via Dual-Level Graph Expansion for Federated Bundle Recommendation** | Wenchuan Yang, Bo Yan, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.30311) |
+| `2026-12-17` | **Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval** | Wenhan Gao, Jiarui Feng, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.29693) |
+| `2026-12-17` | **Internalizing Dense Recommendation Knowledge for Generative Recommendation via Progressive Transfer** | Yuxi Huang, Silin Zhou, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.29601) |
 | `2026-12-17` | **FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation** | Xiao Chen, Xiangmeng Wang, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.28814) |
 | `2026-12-17` | **Generalize or Remember? Rethinking Generative Recommendation from a Data-Centric Perspective** | Yu Wang, Yonghui Yang, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.28748) |
 | `2026-12-17` | **Injecting Flashback-Style Spatio-Temporal Signals into Self-Attention for POI Recommendation** | Yijie Zhang, Congcong Ma | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.28530) |

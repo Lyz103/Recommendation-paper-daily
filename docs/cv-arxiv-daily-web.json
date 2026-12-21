@@ -23223,9 +23223,9 @@
         },
         "2612.25623": {
             "title": "Generative Contextual Ranking: Request-Level Global Optimization of Recommendation Slates",
-            "authors": "Lawrence Liu, Wenjie Hu, Renjie Jiang, Bin Kuang, Xuezhu Tian, Li Yu, Bin Ren, Maggie Wu, Songbin Liu, Peng Wu, Linna Du, Tianqi Lu, Ziliang Zhao, Xuhang He, Yuting Zhang, Rui Li, Qunshu Zhang, Ji Liu",
+            "authors": "Lawrence Liu, Wenjie Hu, Renjie Jiang, Bin Kuang, Xuezhu Tian, Li Yu, Bin Ren, Maggie Wu, Songbin Liu, Peng Wu, Linna Du, Tianqi Lu, Ziliang Zhao, Xuhang He, Yuting Zhang, Ji Liu, Rui Li, Qunshu Zhang",
             "first_author": "Lawrence Liu",
-            "url": "http://arxiv.org/abs/2612.25623v1",
+            "url": "http://arxiv.org/abs/2612.25623v2",
             "pdf_url": "http://arxiv.org/abs/2612.25623",
             "publish_date": "2026-12-15",
             "abstract": "Modern recommender systems typically score user-item pairs independently, even though users consume recommendations as ordered slates. This mismatch prevents rankers from modeling how an item's utility depends on earlier recommendations and can place redundant content close together, reducing diversity and degrading user experience. To solve this problem, we propose Generative Contextual Ranking (GCR), which replaces independent scoring with autoregressive, request-level slate construction. At each step, GCR selects an item conditioned on the user's history and the items already placed, capturing inter-item effects such as topical redundancy, complementarity and position dependence. GCR is a lightweight architectural change that can be inserted at any ranking stage without a full-stack rewrite. Its principal cost is the serving overhead of autoregressive decoding, which we offset with a set of serving optimizations that improve throughput by approximately 10x. Experiments on a large-scale short-form video platform and on a public benchmark demonstrate GCR can improve offline prediction quality and deliver statistically significant online gains.",
@@ -23306,6 +23306,50 @@
             "pdf_url": "http://arxiv.org/abs/2612.28530",
             "publish_date": "2026-12-17",
             "abstract": "Sequential Point-of-Interest (POI) recommendation requires modeling not only sequential dependencies but also spatial and temporal signals. Attention-based sequential recommenders such as SASRec capture long-range dependencies in parallel, but standard self-attention ignores the time gaps, periodic patterns, and geographic distances that are essential in POI recommendation. Flashback-style spatio-temporal modulation has been shown to be effective in RNN-based models, but directly transferring it to self-attention is non-trivial because the inner-product score can be negative and causal masking is required. We propose STARec, whose core module, SpatioTemporal Attention (STAttention), modulates the standard attention score with a temporal term combining periodicity and temporal decay and a spatial term modeling distance decay. STAttention applies softmax normalization and an additive causal mask, preserving parallel computation while injecting spatio-temporal signals only at the score-computation step. Experiments on Gowalla and Foursquare show that the benefit of spatio-temporal modulation is conditional rather than universal. Attention-based models occupy the top two positions on both datasets. STARec achieves the best HR\\(^+\\)@10 and NDCG\\(^+\\)@10 on Gowalla, while SASRec remains stronger on Foursquare and STARec is second. We further use a distance-aware negative sampling protocol that selects the 1,000 locations closest to the user's last location, making evaluation more spatially realistic and challenging than random sampling. Our analysis suggests that lower training loss does not guarantee better test performance and that the temporal term can be redundant or slightly harmful on sparse data, whereas the spatial term is the main contributor. These results indicate that spatio-temporal signals should be injected selectively and validated under dataset-specific conditions.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.30399": {
+            "title": "Degree-Corrected Motif Closure for Graph Contrastive Recommendation",
+            "authors": "Muhammad Naeem, Jian Yu, Zardad Khan, Pola Wang, Zhizhong Liu, Guiling Wang",
+            "first_author": "Muhammad Naeem",
+            "url": "http://arxiv.org/abs/2612.30399v1",
+            "pdf_url": "http://arxiv.org/abs/2612.30399",
+            "publish_date": "2026-12-18",
+            "abstract": "Graph-based recommender systems achieve reasonable performance by modeling user-item interactions as a bipartite graph and propagating collaborative signals via higher-order neigh borhoods. However, there is remain the key issue of sparse interaction sensitivity and pop ularity bias in existing graph collaborative filtering and graph contrastive learning methods. More specifically, high-degree items generally participate in various ways and local subgraphs, making it hard to find whether an observed motif is really informative or only a consequence of node degree. Toaddress this key limitation, we proposed a Degree-Null Motif Surprisal Closure model for recommendation. This method evaluates motif closures against a degree-preserving null expectation and retains only those closures that are surprising beyond popularity effects. Furthermore, a sparse motif-enhanced graph view is formed from retained closures and inte grated with a LightGCN-style recommendation backbone. Furthermore, it is optimized with a ranking loss and graph contrastive regularization. The proposed method preserves useful higher-order motif signals while reducing noisy signals from popular items with the help of comparing each and every motif structure with a degree-preserving null model.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.30311": {
+            "title": "Multi-Relational Dependency Recovery via Dual-Level Graph Expansion for Federated Bundle Recommendation",
+            "authors": "Wenchuan Yang, Bo Yan, Suoyi Tan, Xin Lu",
+            "first_author": "Wenchuan Yang",
+            "url": "http://arxiv.org/abs/2612.30311v1",
+            "pdf_url": "http://arxiv.org/abs/2612.30311",
+            "publish_date": "2026-12-18",
+            "abstract": "Bundle recommendation aims to suggest coherent sets of items as a whole. Most existing methods assume centralized access to user-bundle, user-item, and bundle-item relations. In federated settings, user interactions are distributed across clients, disrupting the propagation of information across these relations. Recovering the missing high-order dependencies can improve recommendation quality but risks exposing fine-grained user preferences. We propose FedBRIDGE, a privacy-aware Federated Bundle Recommendation framework with Integrated Dual-Level Graph Expansion. FedBRIDGE recovers missing dependencies without transmitting raw interactions or explicit user embeddings. At the collaborative level, each client aggregates the bundles and items a user has interacted with into preference proxies. FedBRIDGE uses fuzzy membership matching on these proxies to identify collaborative neighbors across clients. At the composition level, it identifies structurally related neighbors from bundle-item affiliations. Bundle-level contrastive alignment preserves semantic consistency during graph expansion. Experiments on three public datasets show that FedBRIDGE consistently outperforms the strongest federated recommendation baselines across all datasets and metrics, with relative improvements of up to 47.2%.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.29693": {
+            "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+            "authors": "Wenhan Gao, Jiarui Feng, Alvin Chen, Jian Luo, Ruichen Xu, Wenyu Wang, Limei Wang, Junjie Yang, Dongqi Fu, Chenglin Wei, Tao Jia, Ke Pan, Li Yu, Sri Reddy, Jerry Fu, Nipun Mathur, Hong Li, Lars Backstrom",
+            "first_author": "Wenhan Gao",
+            "url": "http://arxiv.org/abs/2612.29693v1",
+            "pdf_url": "http://arxiv.org/abs/2612.29693",
+            "publish_date": "2026-12-17",
+            "abstract": "Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID layers, imposing quantization loss and additional computational costs ($O(N^2L^2)$ for attention and $O(NL)$ for linear layers). Although seminal GR literature implicitly assumes that user history must be tokenized into SIDs to predict SID targets, this input discretization is not necessary. Sequential embedding-based retrieval (Seq-EBR, e.g., SASRec, HSTU) can be trained generatively, but it neither discretizes items nor suffers from these issues. We present a core equivalence between GR and Sequential EBR, and based on this insight, we propose Continuous Representations with Isolated Semantic-ID Prediction (CRISP). CRISP aims to decouple item sequence modeling from discrete SID generation to leverage the strengths of both GR and Seq-EBR. To do this, CRISP introduces span-isolated attention, a hierarchical history pointer (HHP), and an SID output head such that inference only sees a compact item embedding sequence, retains ANN-free generative retrieval ability, and benefits from in-context learning like LLMs. Experiments demonstrate that CRISP achieves SOTA performance, on average +33.8% Recall@32 on RecIF-Bench alongside a $>4\\times$ inference speedup and +9.6% HR@10 on Amazon over OneRec.",
+            "primary_category": "cs.AI",
+            "code_url": "null"
+        },
+        "2612.29601": {
+            "title": "Internalizing Dense Recommendation Knowledge for Generative Recommendation via Progressive Transfer",
+            "authors": "Yuxi Huang, Silin Zhou, Chenhao Wang, Rui Zhang, Shen Gao, Shuo Shang",
+            "first_author": "Yuxi Huang",
+            "url": "http://arxiv.org/abs/2612.29601v1",
+            "pdf_url": "http://arxiv.org/abs/2612.29601",
+            "publish_date": "2026-12-17",
+            "abstract": "Generative recommendation (GR) has emerged as a promising paradigm for end-to-end item retrieval, directly generating semantic identifiers (SIDs) of target items from user interaction histories. Recent studies have highlighted the value of dense recommendation (DR) knowledge for improving performance in GR. However, existing approaches primarily exploit DR knowledge for SID learning or auxiliary dense retrieval, leaving its potential for training the generative model itself underexplored. We propose DEGET, a progressive Dense-to-Generative Transfer framework that integrates DR knowledge of dense matching into GR's native encoder-decoder architecture. DEGET first jointly optimizes the semantic projector and encoder through full-catalog dense matching, enabling them to capture user preference knowledge from DR. The learned projector is then used to quantize items into SIDs. With the entire encoder and dense item representations frozen, which preserve user preference knowledge learned from the full catalog, DEGET trains the decoder to express this dense knowledge through SID generation, thereby grounding the shared SID embeddings in DR knowledge. These SID embeddings are subsequently combined with the frozen item representations for SID-based history encoding, and joint encoder-decoder adaptation internalizes the transferred knowledge within GR. Extensive experiments on real-world datasets demonstrate substantial improvements over strong recommendation baselines. By preserving baseline SID tokenizers and applying DEGET's progressive transfer strategy, existing GR methods also achieve consistent performance gains. Our code is available at https://github.com/yxhuang-Jade/DEGET.",
             "primary_category": "cs.IR",
             "code_url": "null"
         }
