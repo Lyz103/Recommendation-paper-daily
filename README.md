@@ -26,6 +26,9 @@
 | Date | Title | Authors | Links |
 |:----------:|:---|:---|:---:|
 | `2005-12-29` | **The Topology of Music Recommendation Networks** | Pedro Cano, Oscar Celma, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/physics/0512266) |
+| `2026-12-18` | **MosaicRec: Diagnosing Specification Grounding and Set Construction in Recommendation Agents** | Zhiyi Shi, Xi Zhu, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.31020) |
+| `2026-12-18` | **SPA: A Structured Preference Attribution Framework for LLM-Based Explainable Recommendation** | Yuxiang Li, Yixin Song, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.30909) |
+| `2026-12-18` | **GReCF: Generative Recommendation via Continuous-Space Collaborative Filtering** | Zhongzheng Wang, Zhewei Li, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.30575) |
 | `2026-12-18` | **Degree-Corrected Motif Closure for Graph Contrastive Recommendation** | Muhammad Naeem, Jian Yu, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.30399) |
 | `2026-12-18` | **Multi-Relational Dependency Recovery via Dual-Level Graph Expansion for Federated Bundle Recommendation** | Wenchuan Yang, Bo Yan, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.30311) |
 | `2026-12-17` | **Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval** | Wenhan Gao, Jiarui Feng, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.29693) |
