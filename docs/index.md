@@ -23,6 +23,15 @@ layout: default
 | Date | Title | Authors | Links |
 |:----------:|:---|:---|:---:|
 | `2005-12-29` | **The Topology of Music Recommendation Networks** | Pedro Cano, Oscar Celma, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/physics/0512266) |
+| `2026-12-21` | **Exploiting Complementary Item Information for Generative Recommendation** | Zhongjin Zhang, Cong Fu, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.35385) |
+| `2026-12-21` | **From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation** | Kaifeng Guo, Yu Rong, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.35210) |
+| `2026-12-21` | **Marketing to Shopping Agents: When More Recommendations Lead to Fewer Authorised Orders** | Mohammad Amin Abbasi, Farnaz Sadat Mirnezami | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.34869) |
+| `2026-12-21` | **Real-Time Adaptive Tour Recommendation with Agentic AI** | Kwan Hui Lim, Aldy Gunawan, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.34647) |
+| `2026-12-21` | **DG-HCA: Dual-Granularity Hierarchical Credit Assignment for Generative Recommendation** | Yuqi Lu, Jiayuan Ma, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.34367) |
+| `2026-12-21` | **MemVista: Domain-Adaptive User Memory Evolution for LLM Recommendation Agents** | Ziyi Ni, Wangzi Yao, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.34311) |
+| `2026-12-21` | **Preference Optimization for LLM-Native Music Recommendation** | Yihan Wu, Longfei Yun, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.34227) |
+| `2026-12-21` | **DualSpec: Joint Spectral Inversion and Distillation for LLM-enhanced Sequential Recommendation** | Zesheng Li, Yudian Wang, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.34193) |
+| `2026-12-21` | **Old Histories, New Catalogs: Diagnosing Target Reachability in Dormant Recommendation** | Jiandong Ding | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.34130) |
 | `2026-12-19` | **Causality-Guided Proactive Research Agents for Personalized Medication Recommendation** | Xiaoyan Zhao, Xiang Li, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.32030) |
 | `2026-12-19` | **Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives** | Gezheng Wen, Michael Cancino, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.31943) |
 | `2026-12-18` | **MosaicRec: Diagnosing Specification Grounding and Set Construction in Recommendation Agents** | Zhiyi Shi, Xi Zhu, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.31020) |
