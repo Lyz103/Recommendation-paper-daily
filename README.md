@@ -1,4 +1,4 @@
-## Updated on 2026-12-21
+## Updated on 2026-12-22
 
 ---
 
@@ -26,6 +26,8 @@
 | Date | Title | Authors | Links |
 |:----------:|:---|:---|:---:|
 | `2005-12-29` | **The Topology of Music Recommendation Networks** | Pedro Cano, Oscar Celma, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/physics/0512266) |
+| `2026-12-19` | **Causality-Guided Proactive Research Agents for Personalized Medication Recommendation** | Xiaoyan Zhao, Xiang Li, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.32030) |
+| `2026-12-19` | **Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Negatives** | Gezheng Wen, Michael Cancino, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.31943) |
 | `2026-12-18` | **MosaicRec: Diagnosing Specification Grounding and Set Construction in Recommendation Agents** | Zhiyi Shi, Xi Zhu, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.31020) |
 | `2026-12-18` | **SPA: A Structured Preference Attribution Framework for LLM-Based Explainable Recommendation** | Yuxiang Li, Yixin Song, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.30909) |
 | `2026-12-18` | **GReCF: Generative Recommendation via Continuous-Space Collaborative Filtering** | Zhongzheng Wang, Zhewei Li, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.30575) |
