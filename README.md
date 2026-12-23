@@ -1,4 +1,4 @@
-## Updated on 2026-12-22
+## Updated on 2026-12-23
 
 ---
 
@@ -26,6 +26,8 @@
 | Date | Title | Authors | Links |
 |:----------:|:---|:---|:---:|
 | `2005-12-29` | **The Topology of Music Recommendation Networks** | Pedro Cano, Oscar Celma, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/physics/0512266) |
+| `2026-12-22` | **B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems** | Francesca Stefano, Francesco Zanichelli, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.36801) |
+| `2026-12-22` | **Scale-aware Identifiers for Generative Recommendation** | Peiyao Xiao, Juan Zha, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.36146) |
 | `2026-12-21` | **Exploiting Complementary Item Information for Generative Recommendation** | Zhongjin Zhang, Cong Fu, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.35385) |
 | `2026-12-21` | **From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagement in Generative Recommendation** | Kaifeng Guo, Yu Rong, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.35210) |
 | `2026-12-21` | **Marketing to Shopping Agents: When More Recommendations Lead to Fewer Authorised Orders** | Mohammad Amin Abbasi, Farnaz Sadat Mirnezami | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.34869) |
