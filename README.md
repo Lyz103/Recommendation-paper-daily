@@ -1,4 +1,4 @@
-## Updated on 2026-12-24
+## Updated on 2026-12-25
 
 ---
 
@@ -26,6 +26,9 @@
 | Date | Title | Authors | Links |
 |:----------:|:---|:---|:---:|
 | `2005-12-29` | **The Topology of Music Recommendation Networks** | Pedro Cano, Oscar Celma, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/physics/0512266) |
+| `2026-12-24` | **Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation** | Fengshi Zhang, Cong Xu, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.41137) |
+| `2026-12-24` | **REFORGE: \underline{Re}thinking KV Management \underline{for} Efficient \underline{Ge}nerative Recommendation Serving** | Ruiyang Chen, Pingyi Huo, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.40988) |
+| `2026-12-24` | **Generalizable Generative Recommendation with Relationship-Aware Code Indices** | Jujia Zhao, Xinyu Lin, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.40566) |
 | `2026-12-23` | **Adaptive Calibration for Reliable Recommendations** | Nitin Bisht, Huan Huo, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.38501) |
 | `2026-12-22` | **Personalized Flow Matching with Dual Preference Dynamics for Sequential Recommendation** | Chengkai Liu, Jianling Wang, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.37739) |
 | `2026-12-22` | **B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems** | Francesca Stefano, Francesco Zanichelli, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.36801) |
