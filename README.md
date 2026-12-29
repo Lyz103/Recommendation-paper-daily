@@ -1,4 +1,4 @@
-## Updated on 2026-12-28
+## Updated on 2026-12-29
 
 ---
 
@@ -26,6 +26,13 @@
 | Date | Title | Authors | Links |
 |:----------:|:---|:---|:---:|
 | `2005-12-29` | **The Topology of Music Recommendation Networks** | Pedro Cano, Oscar Celma, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/physics/0512266) |
+| `2026-12-27` | **Beyond Two-Tower, Back to Local: Reproducing and Benchmarking ContextGNN for Top-K Recommendation** | Cosimo Curri, Selma Jawhari Idrissi, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.43341) |
+| `2026-12-27` | **Mitigating Reward Hacking in LLM-based Recommendation: A Preference Optimization Approach** | Heyu Chen, Junkang Wu, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.43339) |
+| `2026-12-26` | **Preference-Based Food Recommendation Under Phenylketonuria Dietary Limits: An Offline Evaluation with Portion-Level Feasibility Checks** | Malihe Aliasgari, Mardhiat Ajetunmobi, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.43045) |
+| `2026-12-25` | **DriftSID-Bench: Measuring Semantic-ID Codebook Drift, Head-vs-Cold Trade-Offs, and Serving Physics in Generative Recommendation** | Rishabh Misra | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.42339) |
+| `2026-12-25` | **Noise-tolerant Interest-Chain Distillation from Heterogeneous Evidence for LLM-based Recommendation Systems** | Jing Gao, Zhi Cai, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.42006) |
+| `2026-12-25` | **Geo-Scenic Affect Coding: A Music Recommendation Method That Estimates the Atmosphere of a Scene from Location and Time** | Riku Hayashi, Asako Uraki, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.41899) |
+| `2026-12-25` | **GR-MARC: Group-Robust Multi-Attribution Reward Calibration for Long-Term User Retention in Short-Video Recommendation** | Dezhao Yang, Jingnan Bai, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.41843) |
 | `2026-12-24` | **Shared Sparse Semantic IDs for Autoregressive and Parallel Generative Recommendation** | Fengshi Zhang, Cong Xu, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.41137) |
 | `2026-12-24` | **REFORGE: \underline{Re}thinking KV Management \underline{for} Efficient \underline{Ge}nerative Recommendation Serving** | Ruiyang Chen, Pingyi Huo, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.40988) |
 | `2026-12-24` | **Generalizable Generative Recommendation with Relationship-Aware Code Indices** | Jujia Zhao, Xinyu Lin, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.40566) |
