@@ -23,6 +23,9 @@ layout: default
 | Date | Title | Authors | Links |
 |:----------:|:---|:---|:---:|
 | `2005-12-29` | **The Topology of Music Recommendation Networks** | Pedro Cano, Oscar Celma, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/physics/0512266) |
+| `2026-12-28` | **Guaranteed Adaptive-K in Recommendations** | Nitin Bisht, Linjiang Guo, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.45122) |
+| `2026-12-27` | **Blocking Is Not Enough: Real-Time Item Filtering for Generative Recommendation** | Jie Li, Dudu Luo, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.44000) |
+| `2026-12-27` | **DesignX: Coding and Generation for Recommendation-Based Visual Design** | Bin Xia, Jian Wang, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.43775) |
 | `2026-12-27` | **Beyond Two-Tower, Back to Local: Reproducing and Benchmarking ContextGNN for Top-K Recommendation** | Cosimo Curri, Selma Jawhari Idrissi, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.43341) |
 | `2026-12-27` | **Mitigating Reward Hacking in LLM-based Recommendation: A Preference Optimization Approach** | Heyu Chen, Junkang Wu, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.43339) |
 | `2026-12-26` | **Preference-Based Food Recommendation Under Phenylketonuria Dietary Limits: An Offline Evaluation with Portion-Level Feasibility Checks** | Malihe Aliasgari, Mardhiat Ajetunmobi, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.43045) |
