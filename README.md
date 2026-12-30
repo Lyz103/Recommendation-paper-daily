@@ -1,4 +1,4 @@
-## Updated on 2026-12-29
+## Updated on 2026-12-30
 
 ---
 
@@ -26,6 +26,9 @@
 | Date | Title | Authors | Links |
 |:----------:|:---|:---|:---:|
 | `2005-12-29` | **The Topology of Music Recommendation Networks** | Pedro Cano, Oscar Celma, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/physics/0512266) |
+| `2026-12-29` | **Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization** | Yiyang Chen, Siyuan Du, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.46991) |
+| `2026-12-29` | **A Comparative Study of Recommendation Algorithms for E-commerce Under Data Sparsity** | Phuong-Giang Vu, Hieu T. Nguyen, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.46741) |
+| `2026-12-29` | **Screening tables as supervision: a contemporary reaction benchmark and data-efficient condition recommendation** | Lingli Ge, Fangyuan Li, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.45937) |
 | `2026-12-28` | **Guaranteed Adaptive-K in Recommendations** | Nitin Bisht, Linjiang Guo, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.45122) |
 | `2026-12-27` | **Blocking Is Not Enough: Real-Time Item Filtering for Generative Recommendation** | Jie Li, Dudu Luo, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.44000) |
 | `2026-12-27` | **DesignX: Coding and Generation for Recommendation-Based Visual Design** | Bin Xia, Jian Wang, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.43775) |
