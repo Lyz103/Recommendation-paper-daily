@@ -1,4 +1,4 @@
-## Updated on 2026-12-30
+## Updated on 2026-12-31
 
 ---
 
@@ -26,6 +26,8 @@
 | Date | Title | Authors | Links |
 |:----------:|:---|:---|:---:|
 | `2005-12-29` | **The Topology of Music Recommendation Networks** | Pedro Cano, Oscar Celma, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/physics/0512266) |
+| `2026-12-30` | **CMR: Content-Anchored Selective Memory Retrieval for Long-Sequence Recommendation** | Pinbo Wang, Zhijie Lai, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.48366) |
+| `2026-12-30` | **Replacing Serial Denoising with Parallel Mixtures for Generative Recommendation** | Siran Chen, Songming Zhang, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.48268) |
 | `2026-12-29` | **Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization** | Yiyang Chen, Siyuan Du, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.46991) |
 | `2026-12-29` | **A Comparative Study of Recommendation Algorithms for E-commerce Under Data Sparsity** | Phuong-Giang Vu, Hieu T. Nguyen, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.46741) |
 | `2026-12-29` | **Screening tables as supervision: a contemporary reaction benchmark and data-efficient condition recommendation** | Lingli Ge, Fangyuan Li, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.45937) |
