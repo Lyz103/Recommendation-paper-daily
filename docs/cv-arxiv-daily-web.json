@@ -23748,6 +23748,50 @@
             "abstract": "The dominant generative recommenders rely on serial decoding. They either emit discrete semantic identifiers (SIDs) autoregressively or recover them via multi-step denoising. Discrete diffusion improves generation consistency under bidirectional context. Yet inference remains sequential, requiring repeated backbone evaluations and incurring growing computational costs as the number of denoising steps or beam width increases. To address this, we propose SwiftDiff, a one-pass diffusion framework that shifts the modeling of cross-position dependence from serial denoising depth to parallel width. At its core, Joint User-Conditioned Mixture Prediction (JUMP) models the joint SID distribution through a user-conditioned mixture of parallel branches sharing a single backbone evaluation. FlashJUMP enables efficient full-catalog scoring through fused GPU operators, while History-Aware Tilting (HAT) further refines the distribution toward preferences learned from historical behavior. On six Amazon benchmarks, SwiftDiff achieves superior accuracy at orders-of-magnitude lower latency. Moreover, JUMP generalizes well as a plug-and-play decoder, accelerating three diffusion backbones by 23-140$\\times$ without accuracy loss.",
             "primary_category": "cs.IR",
             "code_url": "null"
+        },
+        "2612.50101": {
+            "title": "LaMR: Latent Memory for Long-Horizon Recommendation Agents",
+            "authors": "Chengliang Liu, Haohao Qu, Wenqi Fan, Qing Li",
+            "first_author": "Chengliang Liu",
+            "url": "http://arxiv.org/abs/2612.50101v1",
+            "pdf_url": "http://arxiv.org/abs/2612.50101",
+            "publish_date": "2026-12-31",
+            "abstract": "Recommendation agents (RecAgents) built on large language models (LLMs) increasingly serve users over long horizons, where re-reading full histories becomes increasingly expensive. Prevailing text-memory RecAgents rewrite textual memories via extra LLM calls, incurring costly generation, blocking gradients, and losing collaborative signals. Continuous latent memories avoid decoding, yet RecAgents pose three obstacles: multimodal cold-start writing, fixed-capacity readout dilution, and long-horizon credit assignment without text targets. We propose LaMR, maintaining user memory as a fixed-size LLM-side hidden state written, updated, and read without text decoding. A semantic-collaborative codebook (SCC) maps warm and cold items into compact continuous tokens in a shared code space; recurrent memory update (RMU) compresses each item block into a request-independent state in one generation-free pass, keeping latency flat with near-lossless compression; anchored reading reuses SCC's code space for lightweight fine-grained lookup alongside instruction-aware LLM reasoning; and because updates are differentiable, chain-wise next-item prediction densely supervises intermediate states from observed interactions. Across three InstructRec benchmarks, LaMR consistently outperforms text-memory agents (up to 2.4x higher HitRate@1 at up to 1,247x lower steady-state serving cost), full-text LLMs, and fine-tuned raw-text readers with flat latency; ablations confirm each component.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.49878": {
+            "title": "Across the Beam, Along the Path: Learning to Survive Beam Search in Generative Recommendation",
+            "authors": "Zishang Chen, Chunhao Tian, Caihua Yang, Shoujun Liu, Wei Wang, Haijie Gu, Qi Qi",
+            "first_author": "Zishang Chen",
+            "url": "http://arxiv.org/abs/2612.49878v1",
+            "pdf_url": "http://arxiv.org/abs/2612.49878",
+            "publish_date": "2026-12-31",
+            "abstract": "Generative recommenders retrieve items by decoding their semantic identifiers with beam search. Cross-entropy training rewards the likelihood of the complete identifier. Yet beam search keeps at most $B$ prefixes alive at each step, so a single weak prefix can eliminate a target even when its overall likelihood is high. We introduce B-Alive, a training objective that promotes survival of the target path throughout decoding. At each depth, we compare the target prefix with the $B$-th best competitor across all retained parents. We show that the largest of these cumulative score gaps along the path determines whether the target survives. B-Alive turns this bottleneck gap into a smooth path loss. A lightweight proxy estimates the pruning boundary without an extra backbone pass and doubles as a draft model for faster decoding. We show that the loss yields a token-weighted cross-entropy gradient and bound the weight error from proxy scoring on a fixed frontier by $\\mathcal{O}(\\sqrt\u03b5)$, where $\u03b5$ bounds the accumulated KL divergence. Across four benchmarks, two backbones, and three beam widths, B-Alive achieves the best Recall in all 24 settings, by up to 18.2%, while decoding 14%-32% faster. In a 7-day A/B test on the WeChat MiniApp Platform, B-Alive increased ad revenue by 2.7% in the generative retrieval branch.",
+            "primary_category": "cs.AI",
+            "code_url": "null"
+        },
+        "2612.49707": {
+            "title": "Eliciting User Intent through Adaptive Multiple-Choice Questions for Interactive Recommendation",
+            "authors": "Jujia Zhao, Ruihao Yu, Xin Xin, Zhumin Chen, Suzan Verberne, Zhaochun Ren",
+            "first_author": "Jujia Zhao",
+            "url": "http://arxiv.org/abs/2612.49707v1",
+            "pdf_url": "http://arxiv.org/abs/2612.49707",
+            "publish_date": "2026-12-31",
+            "abstract": "Interactive recommender systems clarify users' current needs and adapt recommendations through active feedback. However, free-form interaction makes it difficult for systems to anticipate how possible responses will update their belief about the user, while requiring users to recall, organize, and articulate preferences that may not yet be clearly formed. To address these challenges, we propose ChoiceRec, a choice-based framework that presents explicit high-level intent hypotheses and asks users to select the one that best matches their current goal. This constrained response space lets users recognize a preferred intent rather than formulate it from scratch and allows the system to anticipate the effect of each choice before asking a question. ChoiceRec maintains a Bayesian latent intent memory, constructs decision-sensitive alternatives from recommendation boundaries and memory uncertainty, uses value of information to decide when to ask, and incorporates each choice through a Laplace posterior update. Across three public datasets, ChoiceRec consistently outperforms SOTA baselines in both ranking performance and interaction effectiveness.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
+        },
+        "2612.49494": {
+            "title": "From Brand Preference to Position Bias: How Marketing Claims Reshape LLM Product Recommendations",
+            "authors": "Xi Chu",
+            "first_author": "Xi Chu",
+            "url": "http://arxiv.org/abs/2612.49494v1",
+            "pdf_url": "http://arxiv.org/abs/2612.49494",
+            "publish_date": "2026-12-30",
+            "abstract": "A new brand starts winning recommendations after adding a marketing claim. Does it still win when the products switch places? We analyze 2,219 choices by three large language models. Each model chose between an established skincare brand (the incumbent) and a fictional challenger. With no added text, the incumbent won all 147 valid choices. When listed first, the challenger won a majority in 44 of 90 comparisons. In 19 of those 44, the incumbent regained the majority when the order was reversed. This happened in 13 of 20 cases with GPT-4o-mini, six of eight with Claude Sonnet and none of 16 with Gemini Flash. In a related public dataset covering four skincare tasks in English and Chinese, the challenger lost 24 of 46 first-position wins when listed second. Across 81 series in which a product attribute varied over five levels, the mean absolute gap in selection rates between positions was largest at the first improvement. For some models, a claim can weaken brand preference just enough for presentation order to decide the winner.",
+            "primary_category": "cs.IR",
+            "code_url": "null"
         }
     }
 }

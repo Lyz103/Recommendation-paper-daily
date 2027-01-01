@@ -1,4 +1,4 @@
-## Updated on 2026-12-31
+## Updated on 2027-01-01
 
 ---
 
@@ -26,6 +26,10 @@
 | Date | Title | Authors | Links |
 |:----------:|:---|:---|:---:|
 | `2005-12-29` | **The Topology of Music Recommendation Networks** | Pedro Cano, Oscar Celma, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/physics/0512266) |
+| `2026-12-31` | **LaMR: Latent Memory for Long-Horizon Recommendation Agents** | Chengliang Liu, Haohao Qu, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.50101) |
+| `2026-12-31` | **Across the Beam, Along the Path: Learning to Survive Beam Search in Generative Recommendation** | Zishang Chen, Chunhao Tian, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.49878) |
+| `2026-12-31` | **Eliciting User Intent through Adaptive Multiple-Choice Questions for Interactive Recommendation** | Jujia Zhao, Ruihao Yu, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.49707) |
+| `2026-12-30` | **From Brand Preference to Position Bias: How Marketing Claims Reshape LLM Product Recommendations** | Xi Chu | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.49494) |
 | `2026-12-30` | **CMR: Content-Anchored Selective Memory Retrieval for Long-Sequence Recommendation** | Pinbo Wang, Zhijie Lai, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.48366) |
 | `2026-12-30` | **Replacing Serial Denoising with Parallel Mixtures for Generative Recommendation** | Siran Chen, Songming Zhang, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.48268) |
 | `2026-12-29` | **Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization** | Yiyang Chen, Siyuan Du, et al. | [![arXiv](https://img.shields.io/badge/arXiv-paper-b31b1b)](http://arxiv.org/abs/2612.46991) |
